@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <!-- Title -->
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">VSEPR: Tetrahedral (CH4)</text>
+
+  <!-- Dashed 3D tetrahedron frame edges for depth -->
+  <g stroke="#7c3aed" stroke-width="1.1" stroke-dasharray="3,3" stroke-opacity="0.45">
+    <line x1="120" y1="40" x2="68" y2="124"/>
+    <line x1="120" y1="40" x2="172" y2="124"/>
+    <line x1="120" y1="40" x2="136" y2="146"/>
+    <line x1="68" y1="124" x2="172" y2="124"/>
+    <line x1="68" y1="124" x2="136" y2="146"/>
+    <line x1="172" y1="124" x2="136" y2="146"/>
+  </g>
+
+  <!-- Bonds from central C(120,104): -->
+  <!-- Top H(120,40) plain bond -->
+  <line x1="120" y1="104" x2="120" y2="40" stroke="#0d9488" stroke-width="2.8"/>
+
+  <!-- Left H(68,124) plain in-plane bond -->
+  <line x1="120" y1="104" x2="68" y2="124" stroke="#0d9488" stroke-width="2.8"/>
+
+  <!-- Back-right H(172,124) dashed hash bond (going into page) -->
+  <g stroke="#1e293b" stroke-width="1.9" stroke-linecap="round">
+    <line x1="130" y1="108" x2="132" y2="105"/>
+    <line x1="138" y1="112" x2="141" y2="107"/>
+    <line x1="146" y1="116" x2="150" y2="109"/>
+    <line x1="154" y1="120" x2="159" y2="111"/>
+    <line x1="162" y1="124" x2="168" y2="113"/>
+  </g>
+
+  <!-- Front-bottom H(136,146) solid wedge bond (coming out of page) -->
+  <polygon points="120,104 128,148 143,143" fill="#0d9488"/>
+
+  <!-- Bond angle arc 109.5° between top and left bond -->
+  <path d="M120,74 A30,30 0 0,0 92,115" fill="none" stroke="#e11d48" stroke-width="1.8"/>
+  <text x="86" y="79" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#e11d48" text-anchor="end">109.5°</text>
+
+  <!-- Atoms -->
+  <circle cx="120" cy="104" r="14" fill="#eff6ff" stroke="#1e293b" stroke-width="2"/>
+  <text x="120" y="109" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">C</text>
+
+  <circle cx="120" cy="40" r="10.5" fill="#f0fdfa" stroke="#0d9488" stroke-width="2"/>
+  <text x="120" y="44" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0d9488" text-anchor="middle">H</text>
+
+  <circle cx="68" cy="124" r="10.5" fill="#f0fdfa" stroke="#0d9488" stroke-width="2"/>
+  <text x="68" y="128" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0d9488" text-anchor="middle">H</text>
+
+  <circle cx="172" cy="124" r="10.5" fill="#f0fdfa" stroke="#0d9488" stroke-width="2"/>
+  <text x="172" y="128" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0d9488" text-anchor="middle">H</text>
+
+  <circle cx="136" cy="146" r="10.5" fill="#f0fdfa" stroke="#0d9488" stroke-width="2"/>
+  <text x="136" y="150" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#0d9488" text-anchor="middle">H</text>
+
+  <!-- Wedge / Dash legend & footer -->
+  <text x="195" y="104" font-family="sans-serif" font-size="9" font-weight="700" fill="#1e293b" text-anchor="middle">Back</text>
+  <text x="120" y="178" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#1e293b" text-anchor="middle">sp³ Hybridized   |   AB4   (0 LP)</text>
+</svg>

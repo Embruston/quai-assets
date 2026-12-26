@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <!-- Title -->
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">s and p Atomic Orbitals</text>
+
+  <!-- s orbital (left) -->
+  <g transform="translate(56,92)">
+    <line x1="-36" y1="0" x2="36" y2="0" stroke="#1e293b" stroke-width="1.2" stroke-opacity="0.4"/>
+    <line x1="0" y1="-36" x2="0" y2="36" stroke="#1e293b" stroke-width="1.2" stroke-opacity="0.4"/>
+    <circle cx="0" cy="0" r="24" fill="#eff6ff" stroke="#2563eb" stroke-width="2.2"/>
+    <circle cx="0" cy="0" r="14" fill="none" stroke="#2563eb" stroke-width="1" stroke-dasharray="3,2" stroke-opacity="0.5"/>
+    <circle cx="0" cy="0" r="2.2" fill="#1e293b"/>
+    <text x="0" y="5" font-family="sans-serif" font-size="10" font-weight="700" fill="#2563eb" text-anchor="end" dx="-5" dy="-9">+</text>
+    <text x="0" y="50" font-family="sans-serif" font-size="11" font-weight="700" fill="#2563eb" text-anchor="middle">s-orbital</text>
+    <text x="0" y="63" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#1e293b" text-anchor="middle">Spherical (l = 0)</text>
+  </g>
+
+  <!-- Divider -->
+  <line x1="114" y1="36" x2="114" y2="160" stroke="#1e293b" stroke-width="1" stroke-dasharray="3,4" stroke-opacity="0.3"/>
+
+  <!-- p orbital (right, dumbbell pz vertical) -->
+  <g transform="translate(174,92)">
+    <line x1="-38" y1="0" x2="38" y2="0" stroke="#1e293b" stroke-width="1.2" stroke-opacity="0.5"/>
+    <line x1="0" y1="-44" x2="0" y2="44" stroke="#1e293b" stroke-width="1.2" stroke-opacity="0.5"/>
+    <!-- Nodal plane label -->
+    <text x="38" y="-4" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#1e293b" text-anchor="end">node</text>
+
+    <!-- Positive lobe (top) -->
+    <path d="M0,0 C-22,-18 -20,-42 0,-42 C20,-42 22,-18 0,0 Z" fill="#f0fdfa" stroke="#0d9488" stroke-width="2.2"/>
+    <text x="0" y="-21" font-family="sans-serif" font-size="13" font-weight="700" fill="#0d9488" text-anchor="middle">+</text>
+
+    <!-- Negative lobe (bottom) -->
+    <path d="M0,0 C-22,18 -20,42 0,42 C20,42 22,18 0,0 Z" fill="#fef2f2" stroke="#e11d48" stroke-width="2.2"/>
+    <text x="0" y="29" font-family="sans-serif" font-size="13" font-weight="700" fill="#e11d48" text-anchor="middle">−</text>
+
+    <!-- Nucleus -->
+    <circle cx="0" cy="0" r="2.6" fill="#1e293b"/>
+
+    <text x="0" y="54" font-family="sans-serif" font-size="11" font-weight="700" fill="#0d9488" text-anchor="middle">p-orbital (pz)</text>
+    <text x="0" y="67" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#1e293b" text-anchor="middle">Dumbbell (l = 1)</text>
+  </g>
+
+  <!-- Footer -->
+  <text x="120" y="180" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#7c3aed" text-anchor="middle">Angular nodes = l   |   1 nodal plane in p</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <!-- Title -->
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">Carnot Cycle (P–V Diagram)</text>
+
+  <!-- Axes -->
+  <line x1="38" y1="152" x2="216" y2="152" stroke="#1e293b" stroke-width="2"/>
+  <polygon points="222,152 213,148 213,156" fill="#1e293b"/>
+  <text x="224" y="156" font-family="sans-serif" font-size="11" font-weight="700" fill="#1e293b">V</text>
+
+  <line x1="38" y1="152" x2="38" y2="32" stroke="#1e293b" stroke-width="2"/>
+  <polygon points="38,26 34,35 42,35" fill="#1e293b"/>
+  <text x="29" y="34" font-family="sans-serif" font-size="11" font-weight="700" fill="#1e293b" text-anchor="end">P</text>
+
+  <!-- Work done enclosed shaded loop -->
+  <path d="M62,48 Q88,70 132,80 Q150,118 190,126 Q142,132 106,116 Q78,86 62,48 Z"
+        fill="#fefce8" stroke="none"/>
+
+  <!-- 1→2 Isothermal expansion at TH (red) -->
+  <path d="M62,48 Q88,70 132,80" fill="none" stroke="#e11d48" stroke-width="2.5"/>
+  <polygon points="103,72 94,65.5 92,72.5" fill="#e11d48"/>
+  <text x="108" y="61" font-family="sans-serif" font-size="10" font-weight="700" fill="#e11d48">QH (TH)</text>
+
+  <!-- 2→3 Adiabatic expansion (amber) -->
+  <path d="M132,80 Q150,118 190,126" fill="none" stroke="#d97706" stroke-width="2.5"/>
+  <polygon points="163,115 154,108 159,103" fill="#d97706"/>
+  <text x="169" y="101" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#d97706">Q=0</text>
+
+  <!-- 3→4 Isothermal compression at TC (blue) -->
+  <path d="M190,126 Q142,132 106,116" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+  <polygon points="142,126 151,123 149.5,130" fill="#2563eb"/>
+  <text x="148" y="142" font-family="sans-serif" font-size="10" font-weight="700" fill="#2563eb" text-anchor="middle">QC (TC)</text>
+
+  <!-- 4→1 Adiabatic compression (violet) -->
+  <path d="M106,116 Q78,86 62,48" fill="none" stroke="#7c3aed" stroke-width="2.5"/>
+  <polygon points="81,82 88,88.5 82,92" fill="#7c3aed"/>
+  <text x="68" y="96" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#7c3aed" text-anchor="end">Q=0</text>
+
+  <!-- State dots & numbers -->
+  <circle cx="62" cy="48" r="3.4" fill="#1e293b"/>
+  <circle cx="132" cy="80" r="3.4" fill="#1e293b"/>
+  <circle cx="190" cy="126" r="3.4" fill="#1e293b"/>
+  <circle cx="106" cy="116" r="3.4" fill="#1e293b"/>
+  <text x="53" y="47" font-family="sans-serif" font-size="10" font-weight="700" fill="#1e293b" text-anchor="end">1</text>
+  <text x="139" y="77" font-family="sans-serif" font-size="10" font-weight="700" fill="#1e293b">2</text>
+  <text x="197" y="129" font-family="sans-serif" font-size="10" font-weight="700" fill="#1e293b">3</text>
+  <text x="98" y="126" font-family="sans-serif" font-size="10" font-weight="700" fill="#1e293b" text-anchor="end">4</text>
+
+  <!-- Work label inside loop -->
+  <text x="122" y="103" font-family="sans-serif" font-size="11" font-weight="700" fill="#059669" text-anchor="middle">W</text>
+
+  <!-- Efficiency formula -->
+  <text x="120" y="177" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#1e293b" text-anchor="middle">η = 1 − TC / TH = W / QH</text>
+</svg>

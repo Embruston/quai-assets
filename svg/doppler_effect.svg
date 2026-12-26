@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <!-- Title -->
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">Doppler Effect (Moving Source)</text>
+
+  <!-- Asymmetric wavefronts shifting rightward (source moving right) -->
+  <!-- Centers shifted right as wave expands: (106,94,r=18), (97,94,r=34), (88,94,r=50), (79,94,r=66) -->
+  <circle cx="110" cy="94" r="16" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-opacity="0.95"/>
+  <circle cx="101" cy="94" r="31" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-opacity="0.8"/>
+  <circle cx="92" cy="94" r="46" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-opacity="0.65"/>
+  <circle cx="83" cy="94" r="61" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-opacity="0.5"/>
+
+  <!-- Moving Source S at (119, 94) -->
+  <circle cx="119" cy="94" r="8" fill="#fef2f2" stroke="#e11d48" stroke-width="2.2"/>
+  <text x="119" y="98" font-family="sans-serif" font-size="10" font-weight="700" fill="#e11d48" text-anchor="middle">S</text>
+
+  <!-- Velocity arrow vs -->
+  <line x1="129" y1="94" x2="160" y2="94" stroke="#e11d48" stroke-width="2.2" stroke-linecap="round"/>
+  <polygon points="166,94 158,90 158,98" fill="#e11d48"/>
+  <text x="148" y="86" font-family="sans-serif" font-size="10" font-weight="700" fill="#e11d48" text-anchor="middle">vs</text>
+
+  <!-- Observer A (behind, stretched λ, lower f) -->
+  <circle cx="16" cy="94" r="6" fill="#fefce8" stroke="#d97706" stroke-width="1.8"/>
+  <text x="16" y="79" font-family="sans-serif" font-size="10" font-weight="700" fill="#d97706" text-anchor="middle">Obs</text>
+  <text x="38" y="160" font-family="sans-serif" font-size="10" font-weight="700" fill="#d97706" text-anchor="middle">Longer λ</text>
+  <text x="38" y="173" font-family="sans-serif" font-size="10" font-weight="700" fill="#d97706" text-anchor="middle">f' &lt; f</text>
+
+  <!-- Observer B (ahead, compressed λ, higher f) -->
+  <circle cx="218" cy="94" r="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
+  <text x="218" y="79" font-family="sans-serif" font-size="10" font-weight="700" fill="#059669" text-anchor="middle">Obs</text>
+  <text x="198" y="160" font-family="sans-serif" font-size="10" font-weight="700" fill="#059669" text-anchor="middle">Shorter λ</text>
+  <text x="198" y="173" font-family="sans-serif" font-size="10" font-weight="700" fill="#059669" text-anchor="middle">f' &gt; f</text>
+
+  <!-- Formula in bottom middle -->
+  <text x="120" y="178" font-family="sans-serif" font-size="10" font-weight="700" fill="#7c3aed" text-anchor="middle">f' = f (v / (v ∓ vs))</text>
+</svg>

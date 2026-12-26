@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <!-- Title -->
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">Bohr Model of Hydrogen Atom</text>
+
+  <!-- Concentric energy shells n=1, n=2, n=3 centered at (114, 96) -->
+  <circle cx="114" cy="96" r="64" fill="#f5f3ff" fill-opacity="0.35" stroke="#7c3aed" stroke-width="1.6" stroke-dasharray="4,3"/>
+  <circle cx="114" cy="96" r="44" fill="#eff6ff" fill-opacity="0.45" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="4,3"/>
+  <circle cx="114" cy="96" r="24" fill="#ecfdf5" fill-opacity="0.55" stroke="#059669" stroke-width="1.6"/>
+
+  <!-- Nucleus +Ze -->
+  <circle cx="114" cy="96" r="9.5" fill="#fef2f2" stroke="#e11d48" stroke-width="2"/>
+  <text x="114" y="100" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#e11d48" text-anchor="middle">+e</text>
+
+  <!-- Electron on n=3 transitioning down to n=2 (emitting photon hν) -->
+  <!-- n=3 top-right (angle -35°): x=114+64*0.819=166.4, y=96-64*0.574=59.3 -->
+  <!-- n=2 top-right (angle -35°): x=114+44*0.819=150.0, y=96-44*0.574=70.8 -->
+  <circle cx="166" cy="59" r="5" fill="#2563eb" stroke="#1e293b" stroke-width="1.4"/>
+  <text x="175" y="57" font-family="sans-serif" font-size="10" font-weight="700" fill="#2563eb">e⁻</text>
+
+  <!-- Transition arrow n=3 -> n=2 -->
+  <line x1="162" y1="62" x2="152" y2="70" stroke="#e11d48" stroke-width="2"/>
+  <polygon points="148,73 156,71 151.5,65.5" fill="#e11d48"/>
+
+  <!-- Emitted photon wavy arrow -->
+  <path d="M162,74 Q169,70 174,77 Q179,84 186,80 Q193,76 198,83" fill="none" stroke="#d97706" stroke-width="2"/>
+  <polygon points="203,87 199,79 194,84" fill="#d97706"/>
+  <text x="196" y="71" font-family="sans-serif" font-size="10" font-weight="700" fill="#d97706" text-anchor="middle">hν = ΔE</text>
+
+  <!-- Shell labels at bottom/left -->
+  <text x="114" y="128" font-family="sans-serif" font-size="9" font-weight="700" fill="#059669" text-anchor="middle">n = 1</text>
+  <text x="72" y="128" font-family="sans-serif" font-size="9" font-weight="700" fill="#2563eb" text-anchor="end">n = 2</text>
+  <text x="54" y="148" font-family="sans-serif" font-size="9" font-weight="700" fill="#7c3aed" text-anchor="end">n = 3</text>
+
+  <!-- Energy values on left -->
+  <text x="10" y="54" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#7c3aed">−1.51 eV</text>
+  <text x="10" y="74" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#2563eb">−3.4 eV</text>
+  <text x="10" y="94" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#059669">−13.6 eV</text>
+
+  <!-- Angular momentum quantization footer -->
+  <text x="120" y="177" font-family="sans-serif" font-size="10" font-weight="700" fill="#1e293b" text-anchor="middle">L = nh / 2π   |   En = −13.6 / n² eV</text>
+</svg>

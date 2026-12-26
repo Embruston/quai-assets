@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <!-- Title -->
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">Benzene Ring (C6H6) — Aromatic</text>
+
+  <!-- Left: Kekulé structure (center 64,96, R=38) -->
+  <!-- Vertices (pointy-top): 0°=(64,58), 60°=(97,77), 120°=(97,115), 180°=(64,134), 240°=(31,115), 300°=(31,77) -->
+  <g>
+    <polygon points="64,58 97,77 97,115 64,134 31,115 31,77" fill="#f0fdfa" stroke="#1e293b" stroke-width="2.4" stroke-linejoin="round"/>
+    <!-- Alternating inner double bonds -->
+    <line x1="64" y1="65" x2="90" y2="80" stroke="#0d9488" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="91" y1="112" x2="64" y2="127" stroke="#0d9488" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="37" y1="111" x2="37" y2="81" stroke="#0d9488" stroke-width="2.2" stroke-linecap="round"/>
+    <text x="64" y="152" font-family="sans-serif" font-size="10" font-weight="700" fill="#1e293b" text-anchor="middle">Kekulé Form</text>
+  </g>
+
+  <!-- Resonance double-headed arrow -->
+  <line x1="108" y1="96" x2="132" y2="96" stroke="#7c3aed" stroke-width="2.2"/>
+  <polygon points="105,96 112,92 112,100" fill="#7c3aed"/>
+  <polygon points="135,96 128,92 128,100" fill="#7c3aed"/>
+
+  <!-- Right: Delocalized π-electron hybrid (center 176,96, R=38) -->
+  <g>
+    <polygon points="176,58 209,77 209,115 176,134 143,115 143,77" fill="#eff6ff" stroke="#1e293b" stroke-width="2.4" stroke-linejoin="round"/>
+    <circle cx="176" cy="96" r="21" fill="none" stroke="#2563eb" stroke-width="2.4"/>
+    <text x="176" y="100" font-family="sans-serif" font-size="10" font-weight="700" fill="#2563eb" text-anchor="middle">6π e⁻</text>
+    <text x="176" y="152" font-family="sans-serif" font-size="10" font-weight="700" fill="#2563eb" text-anchor="middle">Resonance Hybrid</text>
+  </g>
+
+  <!-- C–C bond length & angle info -->
+  <text x="120" y="170" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0d9488" text-anchor="middle">All C–C = 1.39 Å   |   ∠CCC = 120°   |   sp²</text>
+  <text x="120" y="183" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#e11d48" text-anchor="middle">Hückel: 4n + 2 = 6π (n = 1)</text>
+</svg>

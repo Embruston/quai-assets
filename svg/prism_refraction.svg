@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <!-- Title -->
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">Refraction Through a Prism</text>
+
+  <!-- Equilateral glass prism: apex(120,38), base-left(60,144), base-right(180,144) -->
+  <polygon points="120,38 60,144 180,144" fill="#eff6ff" fill-opacity="0.7" stroke="#2563eb" stroke-width="2.4" stroke-linejoin="round"/>
+  <text x="120" y="64" font-family="sans-serif" font-size="11" font-weight="700" fill="#2563eb" text-anchor="middle">A</text>
+  <text x="120" y="137" font-family="sans-serif" font-size="10" font-weight="700" fill="#0d9488" text-anchor="middle">Glass (μ)</text>
+
+  <!-- Incident point P1(92,88) on left face, Emergent point P2(148,88) on right face -->
+  <!-- Normals (dashed perpendicular lines to faces) -->
+  <!-- Left face dir (60,-106) -> normal (-0.870,-0.493) outward -->
+  <line x1="65" y1="73" x2="114" y2="100" stroke="#1e293b" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <!-- Right face dir (60,106) -> normal (0.870,-0.493) outward -->
+  <line x1="175" y1="73" x2="126" y2="100" stroke="#1e293b" stroke-width="1.2" stroke-dasharray="3,2"/>
+
+  <!-- Incident ray from (28,118) to P1(92,88) -->
+  <line x1="28" y1="118" x2="92" y2="88" stroke="#d97706" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon points="62,102 52.5,102.5 55.8,109" fill="#d97706"/>
+
+  <!-- Refracted ray inside prism P1(92,88) -> P2(148,88) -->
+  <line x1="92" y1="88" x2="148" y2="88" stroke="#0d9488" stroke-width="2.4"/>
+
+  <!-- Emergent ray P2(148,88) -> (212,118) -->
+  <line x1="148" y1="88" x2="212" y2="118" stroke="#e11d48" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon points="186,105.8 179.8,98.8 176.5,105.3" fill="#e11d48"/>
+
+  <!-- Extended incident ray & emergent ray back-extension meeting at (120,75) to show deviation δ -->
+  <line x1="92" y1="88" x2="150" y2="61" stroke="#d97706" stroke-width="1.3" stroke-dasharray="3,2"/>
+  <line x1="148" y1="88" x2="110" y2="70" stroke="#e11d48" stroke-width="1.3" stroke-dasharray="3,2"/>
+  <text x="120" y="83" font-family="sans-serif" font-size="11" font-weight="700" fill="#7c3aed" text-anchor="middle">δ</text>
+
+  <!-- Angle labels i, r1, r2, e -->
+  <text x="68" y="92" font-family="sans-serif" font-size="10" font-weight="700" fill="#d97706">i</text>
+  <text x="166" y="92" font-family="sans-serif" font-size="10" font-weight="700" fill="#e11d48">e</text>
+  <text x="99" y="109" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0d9488">r1</text>
+  <text x="133" y="109" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0d9488">r2</text>
+
+  <!-- Labels for rays -->
+  <text x="26" y="131" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#d97706">Incident</text>
+  <text x="215" y="131" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#e11d48" text-anchor="end">Emergent</text>
+
+  <!-- Formula footer -->
+  <text x="120" y="177" font-family="sans-serif" font-size="10" font-weight="700" fill="#1e293b" text-anchor="middle">A = r1 + r2   |   δ = i + e − A</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <!-- Title -->
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">DNA Double Helix (Antiparallel)</text>
+
+  <!-- Horizontal double helix spanning x=30..210, centered y=92, amplitude=30, period=90 -->
+  <g stroke-width="2.4" stroke-linecap="round">
+    <line x1="45" y1="68" x2="45" y2="89" stroke="#e11d48"/><line x1="45" y1="95" x2="45" y2="116" stroke="#d97706"/>
+    <line x1="60" y1="62" x2="60" y2="89" stroke="#059669"/><line x1="60" y1="95" x2="60" y2="122" stroke="#0d9488"/>
+    <line x1="75" y1="68" x2="75" y2="89" stroke="#d97706"/><line x1="75" y1="95" x2="75" y2="116" stroke="#e11d48"/>
+    <line x1="105" y1="68" x2="105" y2="89" stroke="#059669"/><line x1="105" y1="95" x2="105" y2="116" stroke="#0d9488"/>
+    <line x1="120" y1="62" x2="120" y2="89" stroke="#e11d48"/><line x1="120" y1="95" x2="120" y2="122" stroke="#d97706"/>
+    <line x1="135" y1="68" x2="135" y2="89" stroke="#0d9488"/><line x1="135" y1="95" x2="135" y2="116" stroke="#059669"/>
+    <line x1="165" y1="68" x2="165" y2="89" stroke="#d97706"/><line x1="165" y1="95" x2="165" y2="116" stroke="#e11d48"/>
+    <line x1="180" y1="62" x2="180" y2="89" stroke="#059669"/><line x1="180" y1="95" x2="180" y2="122" stroke="#0d9488"/>
+    <line x1="195" y1="68" x2="195" y2="89" stroke="#e11d48"/><line x1="195" y1="95" x2="195" y2="116" stroke="#d97706"/>
+  </g>
+
+  <!-- Strand 1 (blue) sugar-phosphate backbone -->
+  <path d="M30,92 C45,52 75,52 90,92 C105,132 135,132 150,92 C165,52 195,52 210,92"
+        fill="none" stroke="#2563eb" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Strand 2 (violet) antiparallel sugar-phosphate backbone -->
+  <path d="M30,92 C45,132 75,132 90,92 C105,52 135,52 150,92 C165,132 195,132 210,92"
+        fill="none" stroke="#7c3aed" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- 5' and 3' ends -->
+  <text x="24" y="88" font-family="sans-serif" font-size="10" font-weight="700" fill="#2563eb" text-anchor="end">5'</text>
+  <text x="24" y="102" font-family="sans-serif" font-size="10" font-weight="700" fill="#7c3aed" text-anchor="end">3'</text>
+  <text x="216" y="88" font-family="sans-serif" font-size="10" font-weight="700" fill="#7c3aed">5'</text>
+  <text x="216" y="102" font-family="sans-serif" font-size="10" font-weight="700" fill="#2563eb">3'</text>
+
+  <!-- Pitch 3.4 nm bracket (60 to 180 = 1 full turn!) -->
+  <line x1="60" y1="42" x2="180" y2="42" stroke="#1e293b" stroke-width="1.4"/>
+  <polygon points="60,42 66,39 66,45" fill="#1e293b"/>
+  <polygon points="180,42 174,39 174,45" fill="#1e293b"/>
+  <text x="120" y="36" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#1e293b" text-anchor="middle">1 Turn = 3.4 nm (10 bp)</text>
+
+  <!-- Base pairing legend -->
+  <rect x="26" y="138" width="188" height="26" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="72" y="155" font-family="sans-serif" font-size="10" font-weight="700" fill="#e11d48" text-anchor="middle">A = T (2 H-bonds)</text>
+  <text x="166" y="155" font-family="sans-serif" font-size="10" font-weight="700" fill="#059669" text-anchor="middle">G ≡ C (3 H-bonds)</text>
+
+  <!-- Footer -->
+  <text x="120" y="180" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#1e293b" text-anchor="middle">Diameter: 2.0 nm  |  Chargaff: A+G = T+C</text>
+</svg>

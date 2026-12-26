@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <!-- Title -->
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">Ellipse: x²/a² + y²/b² = 1</text>
+
+  <!-- Axes centered at (120, 96) -->
+  <line x1="22" y1="96" x2="216" y2="96" stroke="#1e293b" stroke-width="1.6"/>
+  <polygon points="222,96 213,92 213,100" fill="#1e293b"/>
+  <text x="224" y="100" font-family="sans-serif" font-size="10" font-weight="700" fill="#1e293b">x</text>
+
+  <line x1="120" y1="158" x2="120" y2="34" stroke="#1e293b" stroke-width="1.6"/>
+  <polygon points="120,28 116,36 124,36" fill="#1e293b"/>
+  <text x="128" y="36" font-family="sans-serif" font-size="10" font-weight="700" fill="#1e293b">y</text>
+
+  <!-- Ellipse: a = 78, b = 46 -> c = sqrt(a² - b²) = sqrt(6084 - 2116) = sqrt(3968) = 63.0 -->
+  <ellipse cx="120" cy="96" rx="78" ry="46" fill="#f5f3ff" fill-opacity="0.5" stroke="#7c3aed" stroke-width="2.6"/>
+
+  <!-- Foci F1(-63,0)=(57,96) and F2(+63,0)=(183,96) -->
+  <circle cx="57" cy="96" r="3.6" fill="#e11d48"/>
+  <circle cx="183" cy="96" r="3.6" fill="#e11d48"/>
+  <text x="57" y="111" font-family="sans-serif" font-size="9" font-weight="700" fill="#e11d48" text-anchor="middle">F1</text>
+  <text x="183" y="111" font-family="sans-serif" font-size="9" font-weight="700" fill="#e11d48" text-anchor="middle">F2</text>
+
+  <!-- Point P on ellipse (angle 55°): x=120+78*0.574=165, y=96-46*0.819=58 -->
+  <line x1="57" y1="96" x2="165" y2="58" stroke="#2563eb" stroke-width="1.7" stroke-dasharray="3,2"/>
+  <line x1="183" y1="96" x2="165" y2="58" stroke="#2563eb" stroke-width="1.7" stroke-dasharray="3,2"/>
+  <circle cx="165" cy="58" r="3.6" fill="#2563eb"/>
+  <text x="172" y="55" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#2563eb">P</text>
+
+  <!-- Semi-axes labels -->
+  <line x1="120" y1="96" x2="120" y2="50" stroke="#059669" stroke-width="2"/>
+  <text x="114" y="72" font-family="sans-serif" font-size="10" font-weight="700" fill="#059669" text-anchor="end">b</text>
+  <text x="151" y="109" font-family="sans-serif" font-size="10" font-weight="700" fill="#d97706" text-anchor="middle">ae</text>
+  <text x="200" y="90" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#1e293b">a</text>
+  <text x="40" y="90" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#1e293b" text-anchor="end">−a</text>
+
+  <!-- Vertices dots -->
+  <circle cx="42" cy="96" r="2.6" fill="#1e293b"/>
+  <circle cx="198" cy="96" r="2.6" fill="#1e293b"/>
+  <circle cx="120" cy="50" r="2.6" fill="#1e293b"/>
+  <circle cx="120" cy="142" r="2.6" fill="#1e293b"/>
+
+  <!-- Footer formulas -->
+  <text x="120" y="166" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#2563eb" text-anchor="middle">PF1 + PF2 = 2a   (Major Axis)</text>
+  <text x="120" y="180" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#1e293b" text-anchor="middle">e = √(1 − b²/a²) &lt; 1   |   LR = 2b²/a</text>
+</svg>

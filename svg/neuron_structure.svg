@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <!-- Title -->
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">Neuron (Nerve Cell) Structure</text>
+
+  <!-- Dendrites branching from cell body (soma) at (58,92) -->
+  <g stroke="#2563eb" stroke-width="2" stroke-linecap="round" fill="none">
+    <path d="M44,82 L26,64 M34,72 L30,54 M30,68 L18,68"/>
+    <path d="M40,92 L18,92 M28,92 L20,83 M28,92 L20,101"/>
+    <path d="M44,102 L26,120 M34,112 L30,130 M30,116 L18,116"/>
+    <path d="M52,75 L46,52"/>
+    <path d="M52,109 L46,132"/>
+  </g>
+
+  <!-- Axon line running from cell body to axon terminals -->
+  <line x1="74" y1="92" x2="196" y2="92" stroke="#1e293b" stroke-width="3.6" stroke-linecap="round"/>
+
+  <!-- Myelin sheath segments (Schwann cells) with Nodes of Ranvier gaps -->
+  <rect x="84" y="83" width="26" height="18" rx="7" fill="#fefce8" stroke="#d97706" stroke-width="2"/>
+  <rect x="118" y="83" width="26" height="18" rx="7" fill="#fefce8" stroke="#d97706" stroke-width="2"/>
+  <rect x="152" y="83" width="26" height="18" rx="7" fill="#fefce8" stroke="#d97706" stroke-width="2"/>
+
+  <!-- Axon terminals / synaptic knobs -->
+  <g stroke="#059669" stroke-width="2.2" stroke-linecap="round" fill="none">
+    <path d="M196,92 L212,72"/>
+    <path d="M196,92 L216,92"/>
+    <path d="M196,92 L212,112"/>
+  </g>
+  <circle cx="214" cy="70" r="3.6" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+  <circle cx="219" cy="92" r="3.6" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+  <circle cx="214" cy="114" r="3.6" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+
+  <!-- Cell body (Soma) + Nucleus -->
+  <circle cx="58" cy="92" r="19" fill="#eff6ff" stroke="#2563eb" stroke-width="2.4"/>
+  <circle cx="58" cy="92" r="7.5" fill="#7c3aed" fill-opacity="0.7" stroke="#7c3aed" stroke-width="1.4"/>
+
+  <!-- Labels -->
+  <text x="26" y="47" font-family="sans-serif" font-size="9" font-weight="700" fill="#2563eb" text-anchor="middle">Dendrites</text>
+  <text x="58" y="128" font-family="sans-serif" font-size="9" font-weight="700" fill="#7c3aed" text-anchor="middle">Cell Body</text>
+  <text x="58" y="139" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#7c3aed" text-anchor="middle">(Cyton)</text>
+
+  <line x1="131" y1="83" x2="131" y2="62" stroke="#1e293b" stroke-width="1.1"/>
+  <text x="131" y="57" font-family="sans-serif" font-size="9" font-weight="700" fill="#d97706" text-anchor="middle">Myelin Sheath</text>
+
+  <line x1="114" y1="95" x2="114" y2="120" stroke="#1e293b" stroke-width="1.1"/>
+  <text x="122" y="131" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#e11d48" text-anchor="middle">Node of Ranvier</text>
+
+  <text x="206" y="135" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#059669" text-anchor="middle">Synaptic</text>
+  <text x="206" y="145" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#059669" text-anchor="middle">Knob</text>
+
+  <!-- Impulse direction arrow -->
+  <line x1="72" y1="158" x2="168" y2="158" stroke="#e11d48" stroke-width="2"/>
+  <polygon points="174,158 165,154 165,162" fill="#e11d48"/>
+  <text x="120" y="175" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#e11d48" text-anchor="middle">Nerve Impulse Direction (Dendrite → Axon)</text>
+</svg>

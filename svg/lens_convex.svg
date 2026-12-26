@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <!-- Title -->
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">Convex Lens (Converging)</text>
+
+  <!-- Principal axis -->
+  <line x1="12" y1="98" x2="228" y2="98" stroke="#1e293b" stroke-width="1.6" stroke-dasharray="4,3"/>
+
+  <!-- Biconvex lens centered at x=120 -->
+  <path d="M120,38 Q138,98 120,158 Q102,98 120,38 Z" fill="#eff6ff" stroke="#2563eb" stroke-width="2.2"/>
+  <line x1="120" y1="38" x2="120" y2="158" stroke="#2563eb" stroke-width="1" stroke-dasharray="2,3" stroke-opacity="0.5"/>
+
+  <!-- Focal points F and 2F: f=36 -> F1=84, 2F1=48, F2=156, 2F2=192 -->
+  <!-- Object placed at u=-72 (2F1=48), height h=34 -> image at v=+72 (2F2=192), inverted h'=-34 -->
+  <circle cx="48" cy="98" r="2.6" fill="#1e293b"/>
+  <circle cx="84" cy="98" r="2.6" fill="#e11d48"/>
+  <circle cx="120" cy="98" r="2.6" fill="#1e293b"/>
+  <circle cx="156" cy="98" r="2.6" fill="#e11d48"/>
+  <circle cx="192" cy="98" r="2.6" fill="#1e293b"/>
+
+  <text x="48" y="112" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#1e293b" text-anchor="middle">2F1</text>
+  <text x="84" y="112" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#e11d48" text-anchor="middle">F1</text>
+  <text x="156" y="112" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#e11d48" text-anchor="middle">F2</text>
+  <text x="192" y="91" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#1e293b" text-anchor="middle">2F2</text>
+
+  <!-- Object arrow at x=48 from (48,98) to (48,64) -->
+  <line x1="48" y1="98" x2="48" y2="69" stroke="#059669" stroke-width="2.6"/>
+  <polygon points="48,62 43,72 53,72" fill="#059669"/>
+  <text x="40" y="60" font-family="sans-serif" font-size="10" font-weight="700" fill="#059669" text-anchor="middle">Obj</text>
+
+  <!-- Ray 1: parallel to axis (48,64)->(120,64) then through F2(156,98) to (192,132) -->
+  <polyline points="48,64 120,64 192,132" fill="none" stroke="#d97706" stroke-width="1.9"/>
+  <polygon points="90,64 82,60.5 82,67.5" fill="#d97706"/>
+  <polygon points="150,92.3 142,89.6 146.5,84.4" fill="#d97706"/>
+
+  <!-- Ray 2: through optical center (48,64)->(120,98)->(192,132) -->
+  <line x1="48" y1="64" x2="192" y2="132" stroke="#7c3aed" stroke-width="1.9"/>
+  <polygon points="90,83.8 81.5,83.5 84.5,77.2" fill="#7c3aed"/>
+
+  <!-- Real inverted image arrow at x=192 from (192,98) to (192,132) -->
+  <line x1="192" y1="98" x2="192" y2="127" stroke="#e11d48" stroke-width="2.6"/>
+  <polygon points="192,134 187,124 197,124" fill="#e11d48"/>
+  <text x="192" y="147" font-family="sans-serif" font-size="10" font-weight="700" fill="#e11d48" text-anchor="middle">Image</text>
+
+  <!-- Formula footer -->
+  <text x="120" y="177" font-family="sans-serif" font-size="10" font-weight="700" fill="#1e293b" text-anchor="middle">1/f = 1/v − 1/u   |   Real &amp; Inverted</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <!-- Title -->
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">Enzyme Lock &amp; Key Model</text>
+
+  <!-- STEP 1 (Left): Enzyme with notched Active Site + matching Substrate -->
+  <g transform="translate(0,0)">
+    <!-- Enzyme body with triangular/trapezoid pocket on top -->
+    <path d="M16,96 C16,74 30,66 38,66 L44,86 L58,86 L64,66 C74,66 86,74 86,96 C86,118 70,126 51,126 C32,126 16,118 16,96 Z"
+          fill="#eff6ff" stroke="#2563eb" stroke-width="2.2" stroke-linejoin="round"/>
+    <text x="51" y="110" font-family="sans-serif" font-size="10" font-weight="700" fill="#2563eb" text-anchor="middle">E</text>
+    <!-- Substrate matching wedge above -->
+    <path d="M39,46 L63,46 L57,64 L45,64 Z" fill="#fefce8" stroke="#d97706" stroke-width="2" stroke-linejoin="round"/>
+    <text x="51" y="57" font-family="sans-serif" font-size="9" font-weight="700" fill="#d97706" text-anchor="middle">S</text>
+    <!-- Downward arrow into active site -->
+    <line x1="51" y1="67" x2="51" y2="79" stroke="#e11d48" stroke-width="1.6"/>
+    <polygon points="51,83 48,77 54,77" fill="#e11d48"/>
+    <text x="51" y="141" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#1e293b" text-anchor="middle">Active Site</text>
+  </g>
+
+  <!-- Arrow 1→2 -->
+  <line x1="89" y1="96" x2="98" y2="96" stroke="#1e293b" stroke-width="1.8"/>
+  <polygon points="102,96 96,93 96,99" fill="#1e293b"/>
+
+  <!-- STEP 2 (Center): E–S Complex -->
+  <g transform="translate(86,0)">
+    <path d="M16,96 C16,74 30,66 38,66 L44,86 L58,86 L64,66 C74,66 86,74 86,96 C86,118 70,126 51,126 C32,126 16,118 16,96 Z"
+          fill="#f5f3ff" stroke="#7c3aed" stroke-width="2.2" stroke-linejoin="round"/>
+    <path d="M39,66 L63,66 L57,85 L45,85 Z" fill="#fefce8" stroke="#d97706" stroke-width="2" stroke-linejoin="round"/>
+    <text x="51" y="79" font-family="sans-serif" font-size="9" font-weight="700" fill="#d97706" text-anchor="middle">S</text>
+    <text x="51" y="110" font-family="sans-serif" font-size="10" font-weight="700" fill="#7c3aed" text-anchor="middle">ES</text>
+    <text x="51" y="141" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#7c3aed" text-anchor="middle">Complex</text>
+  </g>
+
+  <!-- Arrow 2→3 -->
+  <line x1="175" y1="96" x2="184" y2="96" stroke="#1e293b" stroke-width="1.8"/>
+  <polygon points="188,96 182,93 182,99" fill="#1e293b"/>
+
+  <!-- STEP 3 (Right): Products released, Enzyme unchanged -->
+  <g transform="translate(154,0)">
+    <!-- Slightly narrower enzyme copy on right edge -->
+    <path d="M36,98 C36,80 46,72 52,72 L56,88 L66,88 L70,72 C78,72 84,80 84,98 C84,118 72,126 60,126 C48,126 36,118 36,98 Z"
+          fill="#eff6ff" stroke="#2563eb" stroke-width="2" stroke-linejoin="round"/>
+    <text x="60" y="110" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#2563eb" text-anchor="middle">E</text>
+    <!-- Two split product pieces floating up -->
+    <polygon points="44,62 56,62 52,48 42,50" fill="#ecfdf5" stroke="#059669" stroke-width="1.8" stroke-linejoin="round"/>
+    <polygon points="62,60 76,58 74,45 64,46" fill="#f0fdfa" stroke="#0d9488" stroke-width="1.8" stroke-linejoin="round"/>
+    <text x="60" y="40" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#059669" text-anchor="middle">P1 + P2</text>
+    <text x="60" y="141" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#059669" text-anchor="middle">Products</text>
+  </g>
+
+  <!-- Formula footer -->
+  <rect x="30" y="156" width="180" height="24" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="1.2"/>
+  <text x="120" y="172" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#1e293b" text-anchor="middle">E + S  ⇄  ES  →  E + P</text>
+</svg>

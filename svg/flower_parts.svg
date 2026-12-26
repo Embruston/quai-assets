@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <!-- Title -->
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">Parts of a Complete Flower</text>
+
+  <!-- Pedicel & Receptacle -->
+  <line x1="120" y1="138" x2="120" y2="164" stroke="#059669" stroke-width="5" stroke-linecap="round"/>
+  <path d="M98,130 Q120,148 142,130 Z" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+
+  <!-- Sepals (green outer whorl) -->
+  <path d="M102,132 Q74,142 62,126 Q86,122 104,126 Z" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
+  <path d="M138,132 Q166,142 178,126 Q154,122 136,126 Z" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
+
+  <!-- Petals (soft pink/violet inner whorl) -->
+  <path d="M108,124 C66,112 52,66 78,48 C96,36 112,72 114,116 Z" fill="#fef2f2" stroke="#e11d48" stroke-width="1.9"/>
+  <path d="M132,124 C174,112 188,66 162,48 C144,36 128,72 126,116 Z" fill="#fef2f2" stroke="#e11d48" stroke-width="1.9"/>
+
+  <!-- Stamens (filament + anther) -->
+  <line x1="106" y1="122" x2="88" y2="70" stroke="#d97706" stroke-width="2.2"/>
+  <ellipse cx="87" cy="67" rx="7" ry="4" transform="rotate(-20,87,67)" fill="#fefce8" stroke="#d97706" stroke-width="1.8"/>
+  <line x1="134" y1="122" x2="152" y2="70" stroke="#d97706" stroke-width="2.2"/>
+  <ellipse cx="153" cy="67" rx="7" ry="4" transform="rotate(20,153,67)" fill="#fefce8" stroke="#d97706" stroke-width="1.8"/>
+
+  <!-- Carpel / Pistil (center: Ovary, Ovules, Style, Stigma) -->
+  <ellipse cx="120" cy="112" rx="14" ry="18" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2.2"/>
+  <!-- Ovules inside ovary -->
+  <circle cx="115" cy="108" r="3" fill="#2563eb"/>
+  <circle cx="125" cy="108" r="3" fill="#2563eb"/>
+  <circle cx="116" cy="117" r="3" fill="#2563eb"/>
+  <circle cx="124" cy="117" r="3" fill="#2563eb"/>
+  <!-- Style & Stigma -->
+  <line x1="120" y1="94" x2="120" y2="54" stroke="#7c3aed" stroke-width="4.5" stroke-linecap="round"/>
+  <ellipse cx="120" cy="50" rx="10" ry="5" fill="#7c3aed" stroke="#1e293b" stroke-width="1.2"/>
+
+  <!-- Callout labels -->
+  <line x1="130" y1="50" x2="178" y2="38" stroke="#1e293b" stroke-width="1.1"/>
+  <text x="181" y="40" font-family="sans-serif" font-size="9" font-weight="700" fill="#7c3aed">Stigma</text>
+
+  <line x1="82" y1="66" x2="54" y2="42" stroke="#1e293b" stroke-width="1.1"/>
+  <text x="51" y="41" font-family="sans-serif" font-size="9" font-weight="700" fill="#d97706" text-anchor="end">Anther</text>
+
+  <line x1="65" y1="88" x2="42" y2="88" stroke="#1e293b" stroke-width="1.1"/>
+  <text x="39" y="91" font-family="sans-serif" font-size="9" font-weight="700" fill="#e11d48" text-anchor="end">Petal</text>
+
+  <line x1="68" y1="134" x2="44" y2="142" stroke="#1e293b" stroke-width="1.1"/>
+  <text x="41" y="145" font-family="sans-serif" font-size="9" font-weight="700" fill="#059669" text-anchor="end">Sepal</text>
+
+  <line x1="134" y1="112" x2="180" y2="112" stroke="#1e293b" stroke-width="1.1"/>
+  <text x="183" y="110" font-family="sans-serif" font-size="9" font-weight="700" fill="#7c3aed">Ovary</text>
+  <text x="183" y="120" font-family="sans-serif" font-size="8" font-weight="700" fill="#2563eb">(Ovules)</text>
+
+  <line x1="145" y1="86" x2="180" y2="82" stroke="#1e293b" stroke-width="1.1"/>
+  <text x="183" y="84" font-family="sans-serif" font-size="9" font-weight="700" fill="#d97706">Filament</text>
+
+  <!-- Footer -->
+  <text x="120" y="180" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#1e293b" text-anchor="middle">Stamen (♂)  |  Carpel / Pistil (♀)</text>
+</svg>

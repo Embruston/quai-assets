@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <!-- Title -->
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">Nephron (Functional Unit of Kidney)</text>
+
+  <!-- Cortex / Medulla dashed divider -->
+  <line x1="16" y1="92" x2="224" y2="92" stroke="#1e293b" stroke-width="1" stroke-dasharray="3,4" stroke-opacity="0.4"/>
+  <text x="19" y="88" font-family="sans-serif" font-size="8" font-weight="700" fill="#1e293b" fill-opacity="0.65">Cortex</text>
+  <text x="19" y="102" font-family="sans-serif" font-size="8" font-weight="700" fill="#1e293b" fill-opacity="0.65">Medulla</text>
+
+  <!-- Glomerulus capillary tuft -->
+  <path d="M24,62 L44,62" stroke="#e11d48" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M44,62 C50,52 60,54 58,64 C56,72 46,70 48,60 C50,54 62,58 58,68" stroke="#e11d48" stroke-width="2" fill="none"/>
+  <path d="M42,50 L24,50" stroke="#2563eb" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+  <!-- Bowman's Capsule C-cup -->
+  <path d="M40,46 C66,40 72,82 40,78" fill="#fefce8" fill-opacity="0.6" stroke="#d97706" stroke-width="2.6" stroke-linecap="round"/>
+
+  <!-- Continuous Renal Tubule: PCT -> Loop of Henle -> DCT -> Collecting Duct -->
+  <path d="M62,64 C74,56 76,78 86,68 C94,60 98,74 102,88 L102,138 C102,152 120,152 120,138 L120,88 C124,72 134,56 144,66 C152,74 156,56 168,62 L182,62"
+        fill="none" stroke="#0d9488" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M62,64 C74,56 76,78 86,68 C94,60 98,74 102,88 L102,138 C102,152 120,152 120,138 L120,88 C124,72 134,56 144,66 C152,74 156,56 168,62 L182,62"
+        fill="none" stroke="#f0fdfa" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Collecting Duct vertical tube -->
+  <line x1="184" y1="40" x2="184" y2="152" stroke="#7c3aed" stroke-width="7" stroke-linecap="round"/>
+  <line x1="184" y1="40" x2="184" y2="152" stroke="#f5f3ff" stroke-width="3.6" stroke-linecap="round"/>
+  <polygon points="184,158 179,149 189,149" fill="#7c3aed"/>
+
+  <!-- Labels -->
+  <text x="50" y="38" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#e11d48" text-anchor="middle">Glomerulus</text>
+  <text x="86" y="51" font-family="sans-serif" font-size="9" font-weight="700" fill="#0d9488" text-anchor="middle">PCT</text>
+  <text x="148" y="49" font-family="sans-serif" font-size="9" font-weight="700" fill="#0d9488" text-anchor="middle">DCT</text>
+  <text x="195" y="96" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#7c3aed">Collect.</text>
+  <text x="195" y="106" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#7c3aed">Duct</text>
+  <text x="111" y="164" font-family="sans-serif" font-size="9" font-weight="700" fill="#0d9488" text-anchor="middle">Loop of Henle</text>
+  <text x="184" y="169" font-family="sans-serif" font-size="8" font-weight="700" fill="#7c3aed" text-anchor="middle">Urine</text>
+
+  <!-- Descending / Ascending thin arrow cues -->
+  <text x="91" y="128" font-family="sans-serif" font-size="8" font-weight="700" fill="#2563eb" text-anchor="end">H2O out</text>
+  <text x="131" y="128" font-family="sans-serif" font-size="8" font-weight="700" fill="#d97706">NaCl out</text>
+
+  <!-- Footer -->
+  <text x="120" y="182" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#1e293b" text-anchor="middle">Filtration → Reabsorption → Secretion</text>
+</svg>

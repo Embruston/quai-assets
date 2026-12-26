@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <!-- Title -->
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">Concave Mirror Ray Diagram</text>
+
+  <!-- Principal axis -->
+  <line x1="14" y1="98" x2="218" y2="98" stroke="#1e293b" stroke-width="1.6" stroke-dasharray="4,3"/>
+
+  <!-- Concave mirror arc centered at C(102,98), R=90 -> Pole P(192,98) -->
+  <!-- Wait: make curved mirror vertical-ish: x=192-dx -->
+  <path d="M180,38 Q206,98 180,158" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>
+  <!-- Silvered back hatching -->
+  <g stroke="#1e293b" stroke-width="1.2" stroke-opacity="0.45">
+    <line x1="184" y1="47" x2="192" y2="41"/>
+    <line x1="189" y1="62" x2="197" y2="56"/>
+    <line x1="193" y1="78" x2="201" y2="72"/>
+    <line x1="194" y1="98" x2="202" y2="92"/>
+    <line x1="193" y1="118" x2="201" y2="112"/>
+    <line x1="189" y1="134" x2="197" y2="128"/>
+    <line x1="184" y1="149" x2="192" y2="143"/>
+  </g>
+
+  <!-- Pole P(193,98), F(145,98) (f=48), C(97,98) (R=96) -->
+  <circle cx="193" cy="98" r="2.6" fill="#1e293b"/>
+  <circle cx="145" cy="98" r="2.8" fill="#e11d48"/>
+  <circle cx="97" cy="98" r="2.8" fill="#1e293b"/>
+  <text x="200" y="111" font-family="sans-serif" font-size="10" font-weight="700" fill="#1e293b">P</text>
+  <text x="145" y="113" font-family="sans-serif" font-size="10" font-weight="700" fill="#e11d48" text-anchor="middle">F</text>
+  <text x="97" y="113" font-family="sans-serif" font-size="10" font-weight="700" fill="#1e293b" text-anchor="middle">C</text>
+
+  <!-- Object beyond C at x=53 (u = -140), height h=36 (y=62) -->
+  <!-- Mirror eq: 1/v = 1/(-48) - 1/(-140) = -0.02083 + 0.00714 = -0.01369 => v = -73.0 => x_img = 193 - 73 = 120 -->
+  <!-- h_img = -36 * (73/140) = -18.8 => y_img = 98 + 18.8 = 117 -->
+  <line x1="53" y1="98" x2="53" y2="67" stroke="#059669" stroke-width="2.6"/>
+  <polygon points="53,60 48,70 58,70" fill="#059669"/>
+  <text x="53" y="53" font-family="sans-serif" font-size="10" font-weight="700" fill="#059669" text-anchor="middle">Obj</text>
+
+  <!-- Ray 1: parallel to axis (53,62)->(188,62), reflects through F(145,98) to (110,127) -->
+  <polyline points="53,62 188,62 110,126" fill="none" stroke="#d97706" stroke-width="1.9"/>
+  <polygon points="122,62 114,58.5 114,65.5" fill="#d97706"/>
+  <polygon points="160,85 168.5,82.5 164,77.2" fill="#d97706"/>
+
+  <!-- Ray 2: through F(145,98) -> hits mirror near x=190, y=117 -> reflects parallel to axis to (92,117) -->
+  <polyline points="53,62 190,117 92,117" fill="none" stroke="#7c3aed" stroke-width="1.9"/>
+  <polygon points="116,87.3 110,81 107.2,87.5" fill="#7c3aed"/>
+
+  <!-- Real inverted diminished image at x=120 from y=98 to y=117 -->
+  <line x1="120" y1="98" x2="120" y2="112" stroke="#e11d48" stroke-width="2.6"/>
+  <polygon points="120,119 115,110 125,110" fill="#e11d48"/>
+  <text x="120" y="137" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#e11d48" text-anchor="middle">Image</text>
+
+  <!-- Formula footer -->
+  <text x="120" y="177" font-family="sans-serif" font-size="10" font-weight="700" fill="#1e293b" text-anchor="middle">1/f = 1/v + 1/u   |   Real (between F &amp; C)</text>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <!-- Title -->
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">Balanced Wheatstone Bridge</text>
+
+  <!-- Diamond corners: A(52,96), B(120,38), C(188,96), D(120,152) -->
+  <!-- Wire lines between nodes -->
+  <line x1="52" y1="96" x2="120" y2="38" stroke="#1e293b" stroke-width="2"/>
+  <line x1="120" y1="38" x2="188" y2="96" stroke="#1e293b" stroke-width="2"/>
+  <line x1="52" y1="96" x2="120" y2="152" stroke="#1e293b" stroke-width="2"/>
+  <line x1="120" y1="152" x2="188" y2="96" stroke="#1e293b" stroke-width="2"/>
+
+  <!-- External leads at A and C -->
+  <line x1="22" y1="96" x2="52" y2="96" stroke="#1e293b" stroke-width="2"/>
+  <line x1="188" y1="96" x2="218" y2="96" stroke="#1e293b" stroke-width="2"/>
+  <text x="20" y="88" font-family="sans-serif" font-size="10" font-weight="700" fill="#2563eb">+</text>
+  <text x="214" y="88" font-family="sans-serif" font-size="10" font-weight="700" fill="#2563eb">−</text>
+
+  <!-- Central Galvanometer branch B–D -->
+  <line x1="120" y1="38" x2="120" y2="152" stroke="#1e293b" stroke-width="2"/>
+  <circle cx="120" cy="95" r="16" fill="#ecfdf5" stroke="#059669" stroke-width="2.2"/>
+  <text x="120" y="100" font-family="sans-serif" font-size="12" font-weight="700" fill="#059669" text-anchor="middle">G</text>
+  <text x="142" y="99" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#059669">Ig=0</text>
+
+  <!-- Resistor boxes rotated along each arm -->
+  <g transform="translate(86,67) rotate(-40.5)">
+    <rect x="-15" y="-6" width="30" height="12" rx="2" fill="#fefce8" stroke="#d97706" stroke-width="1.8"/>
+  </g>
+  <text x="71" y="57" font-family="sans-serif" font-size="11" font-weight="700" fill="#d97706" text-anchor="end">R1</text>
+
+  <g transform="translate(154,67) rotate(40.5)">
+    <rect x="-15" y="-6" width="30" height="12" rx="2" fill="#fefce8" stroke="#d97706" stroke-width="1.8"/>
+  </g>
+  <text x="169" y="57" font-family="sans-serif" font-size="11" font-weight="700" fill="#d97706">R2</text>
+
+  <g transform="translate(86,124) rotate(39.5)">
+    <rect x="-15" y="-6" width="30" height="12" rx="2" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+  </g>
+  <text x="71" y="139" font-family="sans-serif" font-size="11" font-weight="700" fill="#2563eb" text-anchor="end">R3</text>
+
+  <g transform="translate(154,124) rotate(-39.5)">
+    <rect x="-15" y="-6" width="30" height="12" rx="2" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+  </g>
+  <text x="169" y="139" font-family="sans-serif" font-size="11" font-weight="700" fill="#2563eb">R4</text>
+
+  <!-- Node dots & labels -->
+  <circle cx="52" cy="96" r="3.4" fill="#1e293b"/>
+  <circle cx="120" cy="38" r="3.4" fill="#1e293b"/>
+  <circle cx="188" cy="96" r="3.4" fill="#1e293b"/>
+  <circle cx="120" cy="152" r="3.4" fill="#1e293b"/>
+  <text x="48" y="112" font-family="sans-serif" font-size="10" font-weight="700" fill="#1e293b" text-anchor="end">A</text>
+  <text x="120" y="31" font-family="sans-serif" font-size="10" font-weight="700" fill="#1e293b" text-anchor="middle">B</text>
+  <text x="192" y="112" font-family="sans-serif" font-size="10" font-weight="700" fill="#1e293b">C</text>
+  <text x="120" y="165" font-family="sans-serif" font-size="10" font-weight="700" fill="#1e293b" text-anchor="middle">D</text>
+
+  <!-- Balance condition -->
+  <text x="120" y="182" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#7c3aed" text-anchor="middle">Balanced:  R1 / R2 = R3 / R4</text>
+</svg>

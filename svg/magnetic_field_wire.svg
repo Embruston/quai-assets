@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <!-- Title -->
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">Magnetic Field of Straight Wire</text>
+
+  <!-- Straight wire vertical back half (behind rings) -->
+  <line x1="120" y1="158" x2="120" y2="108" stroke="#e11d48" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Concentric magnetic field ellipses (perspective circles) -->
+  <!-- Outer ring -->
+  <ellipse cx="120" cy="96" rx="74" ry="26" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <!-- Inner ring -->
+  <ellipse cx="120" cy="96" rx="44" ry="15" fill="#eff6ff" fill-opacity="0.45" stroke="#2563eb" stroke-width="2"/>
+
+  <!-- Wire front half (over back arc, passing through plane) -->
+  <line x1="120" y1="96" x2="120" y2="34" stroke="#e11d48" stroke-width="4" stroke-linecap="round"/>
+  <polygon points="120,26 114,38 126,38" fill="#e11d48"/>
+  <text x="131" y="42" font-family="sans-serif" font-size="12" font-weight="700" fill="#e11d48">I</text>
+
+  <!-- Re-draw front bottom arcs over wire for crisp 3D overlap -->
+  <path d="M46,96 A74,26 0 0,0 194,96" fill="none" stroke="#2563eb" stroke-width="2.2"/>
+  <path d="M76,96 A44,15 0 0,0 164,96" fill="none" stroke="#2563eb" stroke-width="2.2"/>
+
+  <!-- Right-hand thumb rule arrows (CCW viewed from above: right on front, left on back) -->
+  <polygon points="154,119 145,117 146,125" fill="#2563eb"/>
+  <polygon points="88,73 97,75 96,67" fill="#2563eb"/>
+  <polygon points="126,111 117,107.5 117,114.5" fill="#2563eb"/>
+
+  <!-- B labels & radius r -->
+  <text x="200" y="99" font-family="sans-serif" font-size="12" font-weight="700" fill="#2563eb">B</text>
+  <line x1="120" y1="96" x2="194" y2="96" stroke="#059669" stroke-width="1.6" stroke-dasharray="3,2"/>
+  <text x="174" y="92" font-family="sans-serif" font-size="10" font-weight="700" fill="#059669">r</text>
+
+  <!-- Dot / Cross side symbols -->
+  <circle cx="34" cy="52" r="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+  <circle cx="34" cy="52" r="2.2" fill="#059669"/>
+  <text x="34" y="70" font-family="sans-serif" font-size="9" font-weight="700" fill="#059669" text-anchor="middle">B out</text>
+
+  <circle cx="206" cy="52" r="8" fill="#fefce8" stroke="#d97706" stroke-width="1.6"/>
+  <line x1="202" y1="48" x2="210" y2="56" stroke="#d97706" stroke-width="1.6"/>
+  <line x1="210" y1="48" x2="202" y2="56" stroke="#d97706" stroke-width="1.6"/>
+  <text x="206" y="70" font-family="sans-serif" font-size="9" font-weight="700" fill="#d97706" text-anchor="middle">B in</text>
+
+  <!-- Right-hand rule & Biot-Savart formula -->
+  <text x="120" y="177" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#1e293b" text-anchor="middle">B = μ0 I / (2πr)   (RH Thumb Rule)</text>
+</svg>

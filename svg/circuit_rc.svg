@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <!-- Title -->
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">Series RC Circuit</text>
+
+  <!-- Circuit loop wires: x=42..198, y=54..136 -->
+  <!-- Top wire: (42,54) -> switch -> resistor -> (198,54) -->
+  <polyline points="42,88 42,54 70,54" fill="none" stroke="#1e293b" stroke-width="2.2"/>
+  <!-- Open/closing switch S -->
+  <circle cx="70" cy="54" r="3" fill="#eff6ff" stroke="#1e293b" stroke-width="1.8"/>
+  <circle cx="94" cy="54" r="3" fill="#eff6ff" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="72" y1="52" x2="91" y2="41" stroke="#e11d48" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="82" y="36" font-family="sans-serif" font-size="10" font-weight="700" fill="#e11d48" text-anchor="middle">S</text>
+
+  <line x1="94" y1="54" x2="116" y2="54" stroke="#1e293b" stroke-width="2.2"/>
+
+  <!-- Resistor R (zigzag) -->
+  <polyline points="116,54 121,45 129,63 137,45 145,63 153,45 161,63 166,54"
+            fill="none" stroke="#d97706" stroke-width="2.4" stroke-linejoin="round"/>
+  <text x="141" y="38" font-family="sans-serif" font-size="11" font-weight="700" fill="#d97706" text-anchor="middle">R</text>
+
+  <polyline points="166,54 198,54 198,87" fill="none" stroke="#1e293b" stroke-width="2.2"/>
+
+  <!-- Capacitor C (parallel plates) -->
+  <line x1="181" y1="87" x2="215" y2="87" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>
+  <line x1="181" y1="101" x2="215" y2="101" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>
+  <text x="172" y="98" font-family="sans-serif" font-size="11" font-weight="700" fill="#2563eb" text-anchor="end">C</text>
+  <text x="208" y="81" font-family="sans-serif" font-size="10" font-weight="700" fill="#e11d48">+q</text>
+  <text x="208" y="114" font-family="sans-serif" font-size="10" font-weight="700" fill="#2563eb">−q</text>
+
+  <!-- Bottom return wire -->
+  <polyline points="198,101 198,136 42,136 42,102" fill="none" stroke="#1e293b" stroke-width="2.2"/>
+
+  <!-- DC Voltage source (battery) at left -->
+  <line x1="27" y1="88" x2="57" y2="88" stroke="#059669" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="34" y1="102" x2="50" y2="102" stroke="#059669" stroke-width="3.4" stroke-linecap="round"/>
+  <text x="22" y="84" font-family="sans-serif" font-size="11" font-weight="700" fill="#059669" text-anchor="end">+</text>
+  <text x="22" y="112" font-family="sans-serif" font-size="11" font-weight="700" fill="#059669" text-anchor="end">−</text>
+  <text x="64" y="99" font-family="sans-serif" font-size="11" font-weight="700" fill="#059669">V0</text>
+
+  <!-- Current arrow I -->
+  <line x1="106" y1="136" x2="132" y2="136" stroke="#7c3aed" stroke-width="2"/>
+  <polygon points="102,136 110,132 110,140" fill="#7c3aed"/>
+  <text x="120" y="151" font-family="sans-serif" font-size="11" font-weight="700" fill="#7c3aed" text-anchor="middle">I(t)</text>
+
+  <!-- Formula box -->
+  <rect x="28" y="159" width="184" height="24" rx="5" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.2"/>
+  <text x="120" y="175" font-family="sans-serif" font-size="10" font-weight="700" fill="#1e293b" text-anchor="middle">q(t) = CV0(1 − e<tspan font-size="7.5" dy="-3">−t/RC</tspan><tspan font-size="10" dy="3">)   τ = RC</tspan></text>
+</svg>

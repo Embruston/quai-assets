@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <!-- Title -->
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">Definite Integral (Area Under Curve)</text>
+
+  <!-- Axes -->
+  <line x1="28" y1="142" x2="216" y2="142" stroke="#1e293b" stroke-width="2"/>
+  <polygon points="222,142 213,138 213,146" fill="#1e293b"/>
+  <text x="224" y="146" font-family="sans-serif" font-size="10" font-weight="700" fill="#1e293b">x</text>
+
+  <line x1="36" y1="154" x2="36" y2="30" stroke="#1e293b" stroke-width="2"/>
+  <polygon points="36,24 32,33 40,33" fill="#1e293b"/>
+  <text x="27" y="34" font-family="sans-serif" font-size="10" font-weight="700" fill="#1e293b" text-anchor="end">y</text>
+
+  <!-- Shaded area between x=a (70) and x=b (180) under curve -->
+  <path d="M70,142 L70,84 C104,48 142,102 180,58 L180,142 Z" fill="#eff6ff" stroke="none"/>
+
+  <!-- Thin Riemann strip dx highlighting differential element -->
+  <rect x="122" y="75" width="12" height="67" fill="#ecfdf5" stroke="#059669" stroke-width="1.3"/>
+  <text x="128" y="114" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#059669" text-anchor="middle">dA</text>
+  <text x="128" y="154" font-family="sans-serif" font-size="9" font-weight="700" fill="#059669" text-anchor="middle">dx</text>
+
+  <!-- Vertical limit lines a and b -->
+  <line x1="70" y1="84" x2="70" y2="142" stroke="#7c3aed" stroke-width="2" stroke-dasharray="4,2"/>
+  <line x1="180" y1="58" x2="180" y2="142" stroke="#7c3aed" stroke-width="2" stroke-dasharray="4,2"/>
+  <text x="70" y="156" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#7c3aed" text-anchor="middle">a</text>
+  <text x="180" y="156" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#7c3aed" text-anchor="middle">b</text>
+
+  <!-- Smooth function curve y = f(x) -->
+  <path d="M44,116 C56,102 62,92 70,84 C104,48 142,102 180,58 C192,45 202,42 210,44"
+        fill="none" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round"/>
+  <text x="182" y="42" font-family="sans-serif" font-size="10" font-weight="700" fill="#2563eb" text-anchor="end">y = f(x)</text>
+
+  <!-- Area label -->
+  <text x="96" y="114" font-family="sans-serif" font-size="10" font-weight="700" fill="#2563eb" text-anchor="middle">Area</text>
+
+  <!-- Footer integral formula -->
+  <rect x="38" y="162" width="164" height="22" rx="5" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.2"/>
+  <text x="120" y="177" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#7c3aed" text-anchor="middle">A = ∫<tspan font-size="7" dy="3">a</tspan><tspan font-size="7" dy="-7" dx="-4">b</tspan><tspan font-size="10.5" dy="4" dx="2"> f(x) dx = F(b) − F(a)</tspan></text>
+</svg>

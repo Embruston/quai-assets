@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <!-- Title -->
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">Exothermic Reaction Profile</text>
+
+  <!-- Axes -->
+  <line x1="36" y1="154" x2="218" y2="154" stroke="#1e293b" stroke-width="2"/>
+  <polygon points="223,154 214,150 214,158" fill="#1e293b"/>
+  <text x="128" y="170" font-family="sans-serif" font-size="10" font-weight="700" fill="#1e293b" text-anchor="middle">Reaction Coordinate</text>
+
+  <line x1="36" y1="154" x2="36" y2="30" stroke="#1e293b" stroke-width="2"/>
+  <polygon points="36,24 32,33 40,33" fill="#1e293b"/>
+  <text x="27" y="34" font-family="sans-serif" font-size="10" font-weight="700" fill="#1e293b" text-anchor="end">E</text>
+
+  <!-- Dashed horizontal reference lines for Reactants (y=88) and Products (y=130) -->
+  <line x1="36" y1="88" x2="206" y2="88" stroke="#1e293b" stroke-width="1.2" stroke-dasharray="3,3" stroke-opacity="0.5"/>
+  <line x1="150" y1="130" x2="206" y2="130" stroke="#1e293b" stroke-width="1.2" stroke-dasharray="3,3" stroke-opacity="0.5"/>
+
+  <!-- Uncatalyzed pathway curve: starts (42,88), peak (108,42), ends (202,130) -->
+  <path d="M42,88 C68,88 80,42 108,42 C136,42 148,130 202,130" fill="none" stroke="#e11d48" stroke-width="2.6" stroke-linecap="round"/>
+
+  <!-- Catalyzed pathway (lower peak at y=66) -->
+  <path d="M42,88 C68,88 84,66 108,66 C132,66 150,130 202,130" fill="none" stroke="#059669" stroke-width="1.9" stroke-dasharray="5,3"/>
+  <text x="115" y="81" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#059669" text-anchor="middle">Catalyzed</text>
+
+  <!-- Reactants & Products labels -->
+  <text x="64" y="81" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#2563eb" text-anchor="middle">Reactants</text>
+  <text x="182" y="143" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0d9488" text-anchor="middle">Products</text>
+  <text x="108" y="34" font-family="sans-serif" font-size="9" font-weight="700" fill="#e11d48" text-anchor="middle">Transition State</text>
+
+  <!-- Ea arrow (y=88 to y=42 at x=98) -->
+  <line x1="94" y1="88" x2="94" y2="48" stroke="#d97706" stroke-width="2"/>
+  <polygon points="94,43 90,50 98,50" fill="#d97706"/>
+  <text x="89" y="69" font-family="sans-serif" font-size="10" font-weight="700" fill="#d97706" text-anchor="end">Ea</text>
+
+  <!-- ΔH < 0 arrow (y=88 down to y=130 at x=196) -->
+  <line x1="196" y1="89" x2="196" y2="124" stroke="#7c3aed" stroke-width="2.2"/>
+  <polygon points="196,129 192,122 200,122" fill="#7c3aed"/>
+  <text x="190" y="112" font-family="sans-serif" font-size="10" font-weight="700" fill="#7c3aed" text-anchor="end">ΔH &lt; 0</text>
+
+  <!-- Footer -->
+  <text x="120" y="184" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#1e293b" text-anchor="middle">Heat Released:  H(prod) &lt; H(react)</text>
+</svg>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <!-- Title -->
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">Ideal Pulley (2T = Support)</text>
+
+  <!-- Ceiling & hatching -->
+  <line x1="65" y1="30" x2="175" y2="30" stroke="#1e293b" stroke-width="2.4" stroke-linecap="round"/>
+  <g stroke="#1e293b" stroke-width="1.1" stroke-opacity="0.45">
+    <line x1="76" y1="30" x2="82" y2="23"/>
+    <line x1="92" y1="30" x2="98" y2="23"/>
+    <line x1="108" y1="30" x2="114" y2="23"/>
+    <line x1="124" y1="30" x2="130" y2="23"/>
+    <line x1="140" y1="30" x2="146" y2="23"/>
+    <line x1="156" y1="30" x2="162" y2="23"/>
+  </g>
+
+  <!-- Support rod with 2T upward arrow -->
+  <line x1="120" y1="30" x2="120" y2="62" stroke="#1e293b" stroke-width="3"/>
+  <line x1="138" y1="53" x2="138" y2="38" stroke="#e11d48" stroke-width="2.2" stroke-linecap="round"/>
+  <polygon points="138,32 134,40 142,40" fill="#e11d48"/>
+  <text x="148" y="48" font-family="sans-serif" font-size="11" font-weight="700" fill="#e11d48">2T</text>
+
+  <!-- Strings -->
+  <line x1="96" y1="62" x2="96" y2="112" stroke="#1e293b" stroke-width="2"/>
+  <line x1="144" y1="62" x2="144" y2="132" stroke="#1e293b" stroke-width="2"/>
+
+  <!-- Pulley wheel -->
+  <circle cx="120" cy="62" r="24" fill="#eff6ff" stroke="#1e293b" stroke-width="2.4"/>
+  <circle cx="120" cy="62" r="16" fill="none" stroke="#2563eb" stroke-width="1.2" stroke-opacity="0.45"/>
+  <circle cx="120" cy="62" r="4" fill="#1e293b"/>
+
+  <!-- Tension T arrows on strings -->
+  <line x1="87" y1="106" x2="87" y2="85" stroke="#2563eb" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="87,79 83,87 91,87" fill="#2563eb"/>
+  <text x="77" y="99" font-family="sans-serif" font-size="11" font-weight="700" fill="#2563eb" text-anchor="end">T</text>
+
+  <line x1="153" y1="126" x2="153" y2="105" stroke="#2563eb" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="153,99 149,107 157,107" fill="#2563eb"/>
+  <text x="163" y="116" font-family="sans-serif" font-size="11" font-weight="700" fill="#2563eb">T</text>
+
+  <!-- Mass m1 (left, lighter) -->
+  <rect x="78" y="112" width="36" height="32" rx="3" fill="#ecfdf5" stroke="#1e293b" stroke-width="2"/>
+  <text x="96" y="132" font-family="sans-serif" font-size="11" font-weight="700" fill="#1e293b" text-anchor="middle">m1</text>
+  <!-- a upward -->
+  <line x1="65" y1="138" x2="65" y2="117" stroke="#059669" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="65,112 61,120 69,120" fill="#059669"/>
+  <text x="57" y="129" font-family="sans-serif" font-size="11" font-weight="700" fill="#059669" text-anchor="end">a</text>
+
+  <!-- m1g -->
+  <line x1="96" y1="144" x2="96" y2="164" stroke="#e11d48" stroke-width="2"/>
+  <polygon points="96,170 92,162 100,162" fill="#e11d48"/>
+  <text x="84" y="167" font-family="sans-serif" font-size="10" font-weight="700" fill="#e11d48" text-anchor="end">m1g</text>
+
+  <!-- Mass m2 (right, heavier) -->
+  <rect x="124" y="132" width="40" height="36" rx="3" fill="#fefce8" stroke="#1e293b" stroke-width="2"/>
+  <text x="144" y="154" font-family="sans-serif" font-size="11" font-weight="700" fill="#1e293b" text-anchor="middle">m2</text>
+  <!-- a downward -->
+  <line x1="176" y1="136" x2="176" y2="157" stroke="#d97706" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="176,162 172,154 180,154" fill="#d97706"/>
+  <text x="185" y="153" font-family="sans-serif" font-size="11" font-weight="700" fill="#d97706">a</text>
+
+  <!-- m2g -->
+  <line x1="144" y1="168" x2="144" y2="180" stroke="#e11d48" stroke-width="2"/>
+  <polygon points="144,185 140,178 148,178" fill="#e11d48"/>
+  <text x="155" y="182" font-family="sans-serif" font-size="10" font-weight="700" fill="#e11d48">m2g</text>
+
+  <!-- Formula label -->
+  <text x="16" y="182" font-family="sans-serif" font-size="10" font-weight="700" fill="#7c3aed">m2 &gt; m1</text>
+</svg>

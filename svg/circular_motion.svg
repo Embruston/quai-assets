@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <!-- Title -->
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">Uniform Circular Motion</text>
+
+  <!-- Circular orbit -->
+  <circle cx="116" cy="98" r="56" fill="#eff6ff" fill-opacity="0.45" stroke="#1e293b" stroke-width="2" stroke-dasharray="5,3"/>
+  <circle cx="116" cy="98" r="3" fill="#1e293b"/>
+  <text x="108" y="110" font-family="sans-serif" font-size="10" font-weight="700" fill="#1e293b" text-anchor="end">O</text>
+
+  <!-- Radius r downward-left -->
+  <line x1="116" y1="98" x2="76" y2="138" stroke="#7c3aed" stroke-width="1.8"/>
+  <text x="86" y="121" font-family="sans-serif" font-size="11" font-weight="700" fill="#7c3aed" text-anchor="end">r</text>
+
+  <!-- Particle at top-right (angle -35 deg from +x): x=116+56*0.819=162, y=98-56*0.574=66 -->
+  <!-- Wait: place cleanly at top (116, 42) so tangent v is horizontal and ac is vertical! -->
+  <!-- Actually 3 o'clock (172,98) or 12 o'clock (116,42): 12 o'clock is super clear! -->
+  <line x1="116" y1="98" x2="116" y2="42" stroke="#1e293b" stroke-width="1.2" stroke-opacity="0.35"/>
+
+  <!-- Velocity v tangent (rightward from 116,42) -->
+  <line x1="116" y1="42" x2="178" y2="42" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round"/>
+  <polygon points="185,42 175,37 175,47" fill="#2563eb"/>
+  <text x="155" y="34" font-family="sans-serif" font-size="12" font-weight="700" fill="#2563eb">v</text>
+
+  <!-- Centripetal acceleration ac (toward center from 116,42) -->
+  <line x1="116" y1="42" x2="116" y2="82" stroke="#e11d48" stroke-width="2.6" stroke-linecap="round"/>
+  <polygon points="116,89 111,79 121,79" fill="#e11d48"/>
+  <text x="125" y="72" font-family="sans-serif" font-size="11" font-weight="700" fill="#e11d48">ac, Fc</text>
+
+  <!-- Right-angle symbol between v and ac -->
+  <polyline points="116,51 125,51 125,42" fill="none" stroke="#1e293b" stroke-width="1.3"/>
+
+  <!-- Mass m dot -->
+  <circle cx="116" cy="42" r="5.5" fill="#059669" stroke="#1e293b" stroke-width="1.8"/>
+  <text x="103" y="36" font-family="sans-serif" font-size="11" font-weight="700" fill="#1e293b" text-anchor="end">m</text>
+
+  <!-- Angular velocity ω curved arrow (clockwise) -->
+  <path d="M180,82 A66,66 0 0,1 174,126" fill="none" stroke="#d97706" stroke-width="2"/>
+  <polygon points="171,132 172,122 179,126" fill="#d97706"/>
+  <text x="190" y="108" font-family="sans-serif" font-size="12" font-weight="700" fill="#d97706">ω</text>
+
+  <!-- Formulas footer -->
+  <text x="120" y="177" font-family="sans-serif" font-size="10" font-weight="700" fill="#1e293b" text-anchor="middle">ac = v²/r = ω²r   |   Fc = mv²/r</text>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <!-- Title -->
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">Inclined Plane &amp; Friction</text>
+
+  <!-- Wedge (base y=156, angle ~30 deg: slope from (32,156) to (194,62)) -->
+  <polygon points="32,156 194,156 194,62" fill="#f5f3ff" fill-opacity="0.45" stroke="#1e293b" stroke-width="2.2" stroke-linejoin="round"/>
+
+  <!-- Angle arc θ at (32,156) -->
+  <path d="M68,156 A36,36 0 0,0 63,138" fill="none" stroke="#7c3aed" stroke-width="2"/>
+  <text x="74" y="149" font-family="sans-serif" font-size="12" font-weight="700" fill="#7c3aed">θ</text>
+
+  <!-- Right angle mark -->
+  <polyline points="184,156 184,146 194,146" fill="none" stroke="#1e293b" stroke-width="1.3"/>
+
+  <!-- Block rotated -30° resting on slope at center (119, 86) -->
+  <!-- Wait: slope unit vector u=(0.865,-0.502), normal n=(-0.502,-0.865) -->
+  <!-- Let center of base on slope be (124,102): half-width=21, height=28 -->
+  <g transform="translate(124,102) rotate(-30.1)">
+    <rect x="-21" y="-28" width="42" height="28" rx="2" fill="#eff6ff" stroke="#1e293b" stroke-width="2"/>
+    <text x="-10" y="-15" font-family="sans-serif" font-size="11" font-weight="700" fill="#1e293b" text-anchor="middle">m</text>
+  </g>
+  <!-- Center of mass of block -->
+  <circle cx="117" cy="94" r="2.2" fill="#1e293b"/>
+
+  <!-- Normal N along n=(-0.502,-0.865) from (117,90) length 48 -> (93,48) -->
+  <line x1="117" y1="90" x2="95" y2="52" stroke="#059669" stroke-width="2.4" stroke-linecap="round"/>
+  <polygon points="92,46 93,56 101,51" fill="#059669"/>
+  <text x="82" y="47" font-family="sans-serif" font-size="12" font-weight="700" fill="#059669" text-anchor="end">N</text>
+
+  <!-- Friction f up the slope along u=(0.865,-0.502) from (124,102) -->
+  <line x1="124" y1="102" x2="165" y2="78" stroke="#d97706" stroke-width="2.4" stroke-linecap="round"/>
+  <polygon points="171,75 161,76 165,83" fill="#d97706"/>
+  <text x="172" y="70" font-family="sans-serif" font-size="11" font-weight="700" fill="#d97706">f</text>
+
+  <!-- mg straight down from (117,90) to (117,145) -->
+  <line x1="117" y1="90" x2="117" y2="140" stroke="#e11d48" stroke-width="2.4" stroke-linecap="round"/>
+  <polygon points="117,147 112,137 122,137" fill="#e11d48"/>
+  <text x="108" y="150" font-family="sans-serif" font-size="11" font-weight="700" fill="#e11d48" text-anchor="end">mg</text>
+
+  <!-- mg cos θ component along -n=(0.502,0.865) length 43 -> (139,127) -->
+  <line x1="117" y1="90" x2="136" y2="123" stroke="#2563eb" stroke-width="1.8" stroke-dasharray="4,2"/>
+  <polygon points="140,129 132,122 139,118" fill="#2563eb"/>
+  <text x="145" y="131" font-family="sans-serif" font-size="10" font-weight="700" fill="#2563eb">mg cosθ</text>
+
+  <!-- mg sin θ component down slope along -u=(-0.865,0.502) length 42 -> (81,111) -->
+  <line x1="117" y1="90" x2="84" y2="109" stroke="#2563eb" stroke-width="1.8" stroke-dasharray="4,2"/>
+  <polygon points="78,113 84,104 89,111" fill="#2563eb"/>
+  <text x="72" y="106" font-family="sans-serif" font-size="10" font-weight="700" fill="#2563eb" text-anchor="end">mg sinθ</text>
+
+  <!-- Formula footer -->
+  <text x="120" y="178" font-family="sans-serif" font-size="10" font-weight="700" fill="#1e293b" text-anchor="middle">N = mg cosθ   |   f = μ mg cosθ</text>
+</svg>

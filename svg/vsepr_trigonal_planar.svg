@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <!-- Title -->
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">VSEPR: Trigonal Planar (BF3)</text>
+
+  <!-- Equilateral triangle plane outline: center (120,104), R=58 -->
+  <!-- Top: (120,46), Bottom-left: (70,133), Bottom-right: (170,133) -->
+  <polygon points="120,46 70,133 170,133" fill="#f0fdfa" fill-opacity="0.55" stroke="#0d9488" stroke-width="1.3" stroke-dasharray="4,3"/>
+
+  <!-- Bonds from center B(120,104) -->
+  <line x1="120" y1="104" x2="120" y2="46" stroke="#1e293b" stroke-width="2.8"/>
+  <line x1="120" y1="104" x2="70" y2="133" stroke="#1e293b" stroke-width="2.8"/>
+  <line x1="120" y1="104" x2="170" y2="133" stroke="#1e293b" stroke-width="2.8"/>
+
+  <!-- Bond angle arcs (120°) -->
+  <path d="M120,76 A28,28 0 0,0 96,118" fill="none" stroke="#e11d48" stroke-width="1.8"/>
+  <text x="82" y="86" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#e11d48" text-anchor="end">120°</text>
+
+  <path d="M120,76 A28,28 0 0,1 144,118" fill="none" stroke="#7c3aed" stroke-width="1.6"/>
+  <text x="158" y="86" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#7c3aed">120°</text>
+
+  <path d="M96,118 A28,28 0 0,0 144,118" fill="none" stroke="#2563eb" stroke-width="1.6"/>
+  <text x="120" y="148" font-family="sans-serif" font-size="10" font-weight="700" fill="#2563eb" text-anchor="middle">120°</text>
+
+  <!-- Central Boron atom -->
+  <circle cx="120" cy="104" r="14" fill="#fefce8" stroke="#d97706" stroke-width="2.2"/>
+  <text x="120" y="109" font-family="sans-serif" font-size="12" font-weight="700" fill="#d97706" text-anchor="middle">B</text>
+
+  <!-- Three Fluorine atoms -->
+  <circle cx="120" cy="46" r="12" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="120" y="50" font-family="sans-serif" font-size="11" font-weight="700" fill="#059669" text-anchor="middle">F</text>
+
+  <circle cx="70" cy="133" r="12" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="70" y="137" font-family="sans-serif" font-size="11" font-weight="700" fill="#059669" text-anchor="middle">F</text>
+
+  <circle cx="170" cy="133" r="12" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="170" y="137" font-family="sans-serif" font-size="11" font-weight="700" fill="#059669" text-anchor="middle">F</text>
+
+  <!-- Footer -->
+  <text x="120" y="177" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#1e293b" text-anchor="middle">sp² Hybridized   |   AB3   |   Planar</text>
+</svg>
