@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">Aldol Condensation Pathway</text>
+  <!-- Step 1: Aldehyde with α-H -->
+  <rect x="20" y="28" width="200" height="28" rx="6" fill="#f0fdfa" stroke="#0d9488" stroke-width="1.6"/>
+  <text x="120" y="46" font-family="sans-serif" font-size="10" font-weight="700" fill="#1e293b" text-anchor="middle">2 CH3–CHO  (must have α-H!)</text>
+  <!-- Arrow down: dil. NaOH -->
+  <line x1="120" y1="56" x2="120" y2="74" stroke="#2563eb" stroke-width="2.2"/>
+  <polygon points="120,79 116,72 124,72" fill="#2563eb"/>
+  <text x="128" y="70" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#2563eb">dil. NaOH (Enolate)</text>
+  <!-- Step 2: β-Hydroxy Aldehyde (Aldol) -->
+  <rect x="18" y="81" width="204" height="30" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+  <text x="120" y="95" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#1e293b" text-anchor="middle">CH3–CH(OH)–CH2–CHO</text>
+  <text x="120" y="106" font-family="sans-serif" font-size="8" font-weight="700" fill="#2563eb" text-anchor="middle">β-Hydroxybutanal (Aldol)</text>
+  <!-- Arrow down: Heat Δ (-H2O) -->
+  <line x1="120" y1="111" x2="120" y2="129" stroke="#e11d48" stroke-width="2.2"/>
+  <polygon points="120,134 116,127 124,127" fill="#e11d48"/>
+  <text x="128" y="125" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#e11d48">Heat (Δ)   − H2O</text>
+  <!-- Step 3: α,β-Unsaturated Aldehyde -->
+  <rect x="18" y="136" width="204" height="30" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="120" y="150" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#1e293b" text-anchor="middle">CH3–CH=CH–CHO  (But-2-enal)</text>
+  <text x="120" y="161" font-family="sans-serif" font-size="8" font-weight="700" fill="#059669" text-anchor="middle">α,β-Unsaturated Aldehyde</text>
+  <!-- Cannizzaro contrast note -->
+  <text x="120" y="182" font-family="sans-serif" font-size="9" font-weight="700" fill="#d97706" text-anchor="middle">No α-H (e.g. HCHO, PhCHO) → Cannizzaro!</text>
+</svg>

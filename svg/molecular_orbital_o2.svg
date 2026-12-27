@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">O2 MO Diagram (2p Region)</text>
+  <!-- Energy arrow on left -->
+  <line x1="20" y1="150" x2="20" y2="34" stroke="#1e293b" stroke-width="1.8"/>
+  <polygon points="20,28 16.5,36 23.5,36" fill="#1e293b"/>
+  <text x="16" y="96" font-family="sans-serif" font-size="9" font-weight="700" fill="#1e293b" text-anchor="middle" transform="rotate(-90,16,96)">Energy</text>
+  <!-- Left & Right Atomic Orbitals 2p (O and O, each 4 e-) -->
+  <line x1="34" y1="90" x2="72" y2="90" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="168" y1="90" x2="206" y2="90" stroke="#1e293b" stroke-width="1.8"/>
+  <text x="53" y="104" font-family="sans-serif" font-size="9" font-weight="700" fill="#0d9488" text-anchor="middle">O (2p⁴)</text>
+  <text x="187" y="104" font-family="sans-serif" font-size="9" font-weight="700" fill="#0d9488" text-anchor="middle">O (2p⁴)</text>
+  <!-- Dashed correlation lines -->
+  <g stroke="#1e293b" stroke-width="1" stroke-dasharray="2,2" stroke-opacity="0.4">
+    <line x1="72" y1="90" x2="104" y2="44"/><line x1="168" y1="90" x2="136" y2="44"/>
+    <line x1="72" y1="90" x2="88" y2="70"/><line x1="168" y1="90" x2="152" y2="70"/>
+    <line x1="72" y1="90" x2="88" y2="112"/><line x1="168" y1="90" x2="152" y2="112"/>
+    <line x1="72" y1="90" x2="104" y2="138"/><line x1="168" y1="90" x2="136" y2="138"/>
+  </g>
+  <!-- MO levels: σ*2pz(y=44), π*2px/y(y=70, 2 unpaired↑!), π2px/y(y=112, 4 e-), σ2pz(y=138, 2 e-) -->
+  <g stroke-width="2.4">
+    <line x1="104" y1="44" x2="136" y2="44" stroke="#e11d48"/>
+    <line x1="88" y1="70" x2="114" y2="70" stroke="#e11d48"/>
+    <line x1="126" y1="70" x2="152" y2="70" stroke="#e11d48"/>
+    <line x1="88" y1="112" x2="114" y2="112" stroke="#2563eb"/>
+    <line x1="126" y1="112" x2="152" y2="112" stroke="#2563eb"/>
+    <line x1="104" y1="138" x2="136" y2="138" stroke="#2563eb"/>
+  </g>
+  <!-- Spin arrows -->
+  <g font-family="sans-serif" font-size="11" font-weight="700" text-anchor="middle">
+    <!-- 2 unpaired electrons in π*2p (paramagnetic!) -->
+    <text x="101" y="67" fill="#e11d48">↑</text>
+    <text x="139" y="67" fill="#e11d48">↑</text>
+    <!-- 4 paired in π2p -->
+    <text x="101" y="109" fill="#2563eb">↑↓</text>
+    <text x="139" y="109" fill="#2563eb">↑↓</text>
+    <!-- 2 paired in σ2pz -->
+    <text x="120" y="135" fill="#2563eb">↑↓</text>
+  </g>
+  <!-- Level labels -->
+  <text x="142" y="47" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#e11d48">σ*2p</text>
+  <text x="157" y="73" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#e11d48">π*2p (2e⁻)</text>
+  <text x="157" y="115" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#2563eb">π2p</text>
+  <text x="142" y="141" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#2563eb">σ2p</text>
+  <!-- Footer -->
+  <text x="120" y="164" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#059669" text-anchor="middle">BO = (N<tspan font-size="7" dy="2">b</tspan><tspan font-size="9.5" dy="-2"> − N</tspan><tspan font-size="7" dy="2">a</tspan><tspan font-size="9.5" dy="-2">)/2 = (6 − 2)/2 = 2</tspan></text>
+  <text x="120" y="180" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#e11d48" text-anchor="middle">2 Unpaired e⁻ in π*2p  ⇒  Paramagnetic!</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">Kepler’s Laws (Elliptical Orbit)</text>
+  <!-- Ellipse: center (120,96), a=80, b=48 -> c = sqrt(6400-2304)=64 -> Sun focus at (56,96) -->
+  <ellipse cx="120" cy="96" rx="80" ry="48" fill="#f5f3ff" fill-opacity="0.35" stroke="#7c3aed" stroke-width="2.2"/>
+  <!-- Equal area wedge 1 (near perihelion, fast) -->
+  <path d="M56,96 L44,78 A80,48 0 0,0 44,114 Z" fill="#fefce8" stroke="#d97706" stroke-width="1.3"/>
+  <!-- Equal area wedge 2 (near aphelion, slow) -->
+  <path d="M56,96 L195,80 A80,48 0 0,1 195,112 Z" fill="#ecfdf5" stroke="#059669" stroke-width="1.3"/>
+  <!-- Sun at focus F1(56,96) -->
+  <circle cx="56" cy="96" r="10.5" fill="#fefce8" stroke="#d97706" stroke-width="2.4"/>
+  <text x="56" y="100" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#d97706" text-anchor="middle">Sun</text>
+  <!-- Second empty focus F2(184,96) -->
+  <circle cx="184" cy="96" r="2.2" fill="#1e293b" fill-opacity="0.45"/>
+  <!-- Planets -->
+  <circle cx="44" cy="78" r="5" fill="#2563eb" stroke="#1e293b" stroke-width="1.2"/>
+  <circle cx="195" cy="80" r="5" fill="#2563eb" stroke="#1e293b" stroke-width="1.2"/>
+  <!-- Area labels -->
+  <text x="35" y="136" font-family="sans-serif" font-size="9" font-weight="700" fill="#d97706" text-anchor="middle">Area A1</text>
+  <text x="160" y="100" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#059669" text-anchor="middle">Area A2</text>
+  <!-- Perihelion & Aphelion labels -->
+  <text x="40" y="64" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#e11d48" text-anchor="middle">Perihelion</text>
+  <text x="40" y="73" font-family="sans-serif" font-size="8" font-weight="700" fill="#e11d48" text-anchor="middle">(v max)</text>
+  <text x="196" y="64" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#2563eb" text-anchor="middle">Aphelion</text>
+  <text x="196" y="73" font-family="sans-serif" font-size="8" font-weight="700" fill="#2563eb" text-anchor="middle">(v min)</text>
+  <!-- Semi-major axis a -->
+  <line x1="120" y1="96" x2="120" y2="48" stroke="#1e293b" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <text x="120" y="42" font-family="sans-serif" font-size="9" font-weight="700" fill="#1e293b" text-anchor="middle">A1 = A2 (equal Δt)</text>
+  <!-- Footer -->
+  <text x="120" y="166" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#7c3aed" text-anchor="middle">dA/dt = L / (2m) = const  (L conserved)</text>
+  <text x="120" y="180" font-family="sans-serif" font-size="10" font-weight="700" fill="#1e293b" text-anchor="middle">Kepler 3rd Law:  T² ∝ a³</text>
+</svg>

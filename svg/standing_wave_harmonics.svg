@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">Standing Waves on a String</text>
+  <!-- Fixed rigid ends vertical bars -->
+  <line x1="32" y1="32" x2="32" y2="156" stroke="#1e293b" stroke-width="2.6"/>
+  <line x1="176" y1="32" x2="176" y2="156" stroke="#1e293b" stroke-width="2.6"/>
+  <!-- n = 1 Fundamental (y=50) -->
+  <path d="M32,50 Q104,24 176,50" fill="none" stroke="#2563eb" stroke-width="2.2"/>
+  <path d="M32,50 Q104,76 176,50" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="4,3"/>
+  <circle cx="32" cy="50" r="2.8" fill="#e11d48"/><circle cx="176" cy="50" r="2.8" fill="#e11d48"/>
+  <text x="184" y="48" font-family="sans-serif" font-size="9" font-weight="700" fill="#2563eb">n=1  f0</text>
+  <text x="184" y="59" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#1e293b">L = λ/2</text>
+  <!-- n = 2 Second Harmonic (y=96) -->
+  <path d="M32,96 Q68,70 104,96 Q140,122 176,96" fill="none" stroke="#059669" stroke-width="2.2"/>
+  <path d="M32,96 Q68,122 104,96 Q140,70 176,96" fill="none" stroke="#059669" stroke-width="1.6" stroke-dasharray="4,3"/>
+  <circle cx="32" cy="96" r="2.8" fill="#e11d48"/><circle cx="104" cy="96" r="2.8" fill="#e11d48"/><circle cx="176" cy="96" r="2.8" fill="#e11d48"/>
+  <text x="184" y="94" font-family="sans-serif" font-size="9" font-weight="700" fill="#059669">n=2  2f0</text>
+  <text x="184" y="105" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#1e293b">L = λ</text>
+  <!-- n = 3 Third Harmonic (y=142) -->
+  <path d="M32,142 Q56,118 80,142 Q104,166 128,142 Q152,118 176,142" fill="none" stroke="#7c3aed" stroke-width="2.2"/>
+  <path d="M32,142 Q56,166 80,142 Q104,118 128,142 Q152,166 176,142" fill="none" stroke="#7c3aed" stroke-width="1.6" stroke-dasharray="4,3"/>
+  <circle cx="32" cy="142" r="2.8" fill="#e11d48"/><circle cx="80" cy="142" r="2.8" fill="#e11d48"/>
+  <circle cx="128" cy="142" r="2.8" fill="#e11d48"/><circle cx="176" cy="142" r="2.8" fill="#e11d48"/>
+  <text x="184" y="140" font-family="sans-serif" font-size="9" font-weight="700" fill="#7c3aed">n=3  3f0</text>
+  <text x="184" y="151" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#1e293b">L = 3λ/2</text>
+  <!-- Node/Antinode legend -->
+  <text x="120" y="180" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#1e293b" text-anchor="middle">Red dot: Node (N)   |   f<tspan font-size="7" dy="2">n</tspan><tspan font-size="9.5" dy="-2"> = n v / (2L)</tspan></text>
+</svg>

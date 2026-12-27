@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">Lac Operon (OFF vs ON)</text>
+  <!-- TOP: SWITCHED OFF (No Lactose -> Repressor blocks Operator) -->
+  <text x="20" y="37" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#e11d48">OFF — No Lactose (Repressed)</text>
+  <line x1="16" y1="68" x2="224" y2="68" stroke="#1e293b" stroke-width="3.2"/>
+  <rect x="20" y="59" width="22" height="18" rx="3" fill="#fefce8" stroke="#d97706" stroke-width="1.5"/>
+  <rect x="46" y="59" width="24" height="18" rx="3" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <rect x="74" y="59" width="24" height="18" rx="3" fill="#fef2f2" stroke="#e11d48" stroke-width="1.5"/>
+  <rect x="106" y="59" width="32" height="18" rx="3" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <rect x="142" y="59" width="32" height="18" rx="3" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <rect x="178" y="59" width="32" height="18" rx="3" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <g font-family="sans-serif" font-size="9" font-weight="700" fill="#1e293b" text-anchor="middle">
+    <text x="31" y="71">i</text><text x="58" y="71">P</text><text x="86" y="71">O</text>
+    <text x="122" y="71">z</text><text x="158" y="71">y</text><text x="194" y="71">a</text>
+  </g>
+  <!-- Active repressor blocking O -->
+  <circle cx="86" cy="51" r="9.5" fill="#e11d48" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="86" y="54" font-family="sans-serif" font-size="7.5" font-weight="700" fill="#fef2f2" text-anchor="middle">Rep</text>
+  <text x="158" y="91" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#e11d48" text-anchor="middle">✗ No Transcription (Blocked)</text>
+  <!-- Divider -->
+  <line x1="16" y1="101" x2="224" y2="101" stroke="#1e293b" stroke-width="1" stroke-dasharray="3,4" stroke-opacity="0.35"/>
+  <!-- BOTTOM: SWITCHED ON (Lactose inducer binds Repressor -> RNA Pol transcribes!) -->
+  <text x="20" y="117" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#059669">ON — Lactose Present (Induced)</text>
+  <line x1="16" y1="146" x2="224" y2="146" stroke="#1e293b" stroke-width="3.2"/>
+  <rect x="20" y="137" width="22" height="18" rx="3" fill="#fefce8" stroke="#d97706" stroke-width="1.5"/>
+  <rect x="46" y="137" width="24" height="18" rx="3" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <rect x="74" y="137" width="24" height="18" rx="3" fill="#f0fdfa" stroke="#0d9488" stroke-width="1.5"/>
+  <rect x="106" y="137" width="32" height="18" rx="3" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <rect x="142" y="137" width="32" height="18" rx="3" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <rect x="178" y="137" width="32" height="18" rx="3" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <g font-family="sans-serif" font-size="9" font-weight="700" fill="#1e293b" text-anchor="middle">
+    <text x="31" y="149">i</text><text x="58" y="149">P</text><text x="86" y="149">O</text>
+    <text x="122" y="149">z</text><text x="158" y="149">y</text><text x="194" y="149">a</text>
+  </g>
+  <!-- Inducer + Inactive Repressor floating away -->
+  <circle cx="84" cy="122" r="6" fill="#d97706"/>
+  <text x="95" y="125" font-family="sans-serif" font-size="7.5" font-weight="700" fill="#d97706">Lactose frees O</text>
+  <!-- Transcription arrow over z, y, a -->
+  <line x1="106" y1="164" x2="208" y2="164" stroke="#059669" stroke-width="2.2"/>
+  <polygon points="214,164 206,160.5 206,167.5" fill="#059669"/>
+  <text x="120" y="177" font-family="sans-serif" font-size="8.2" font-weight="700" fill="#059669" text-anchor="middle">mRNA → β-gal, Permease, Transacetylase</text>
+</svg>

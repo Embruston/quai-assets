@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">Faraday’s Law &amp; Lenz’s Law</text>
+  <!-- Bar magnet moving RIGHT toward coil -->
+  <rect x="20" y="64" width="32" height="28" rx="2" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <rect x="52" y="64" width="32" height="28" rx="2" fill="#fef2f2" stroke="#e11d48" stroke-width="2"/>
+  <text x="36" y="82" font-family="sans-serif" font-size="11" font-weight="700" fill="#059669" text-anchor="middle">S</text>
+  <text x="68" y="82" font-family="sans-serif" font-size="11" font-weight="700" fill="#e11d48" text-anchor="middle">N</text>
+  <!-- Motion arrow v -->
+  <line x1="88" y1="78" x2="112" y2="78" stroke="#e11d48" stroke-width="2.4"/>
+  <polygon points="118,78 110,74 110,82" fill="#e11d48"/>
+  <text x="103" y="70" font-family="sans-serif" font-size="10" font-weight="700" fill="#e11d48" text-anchor="middle">v</text>
+  <!-- Flux lines entering coil -->
+  <path d="M84,68 C108,54 134,54 156,68" fill="none" stroke="#2563eb" stroke-width="1.4" stroke-dasharray="3,2"/>
+  <path d="M84,88 C108,102 134,102 156,88" fill="none" stroke="#2563eb" stroke-width="1.4" stroke-dasharray="3,2"/>
+  <!-- Solenoid coil cylinder on right -->
+  <rect x="130" y="56" width="76" height="44" rx="6" fill="#fefce8" fill-opacity="0.65" stroke="#1e293b" stroke-width="1.4"/>
+  <g fill="none" stroke="#d97706" stroke-width="2.8" stroke-linecap="round">
+    <path d="M138,56 C144,56 146,100 152,100"/>
+    <path d="M154,56 C160,56 162,100 168,100"/>
+    <path d="M170,56 C176,56 178,100 184,100"/>
+    <path d="M186,56 C192,56 194,100 200,100"/>
+  </g>
+  <!-- Induced opposing N pole on left face of coil -->
+  <text x="128" y="49" font-family="sans-serif" font-size="9" font-weight="700" fill="#7c3aed" text-anchor="middle">Ind. N (repels)</text>
+  <!-- Galvanometer circuit connected below -->
+  <polyline points="138,100 138,136 156,136" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <polyline points="200,100 200,136 184,136" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <circle cx="170" cy="136" r="14" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="170" y="140" font-family="sans-serif" font-size="11" font-weight="700" fill="#2563eb" text-anchor="middle">G</text>
+  <line x1="170" y1="132" x2="177" y2="126" stroke="#e11d48" stroke-width="1.8"/>
+  <text x="64" y="128" font-family="sans-serif" font-size="9" font-weight="700" fill="#2563eb" text-anchor="middle">Changing Φ<tspan font-size="7" dy="2">B</tspan></text>
+  <text x="64" y="140" font-family="sans-serif" font-size="9" font-weight="700" fill="#059669" text-anchor="middle">⇒ Induced I</text>
+  <!-- Faraday equation -->
+  <rect x="34" y="158" width="172" height="24" rx="5" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.2"/>
+  <text x="120" y="174" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#7c3aed" text-anchor="middle">ε = −N dΦ<tspan font-size="7.5" dy="2">B</tspan><tspan font-size="10.5" dy="-2"> / dt   (Lenz: −)</tspan></text>
+</svg>

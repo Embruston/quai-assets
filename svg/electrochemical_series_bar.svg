@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">Electrochemical Series (E° red)</text>
+  <!-- Central vertical scale bar -->
+  <line x1="120" y1="30" x2="120" y2="156" stroke="#1e293b" stroke-width="3" stroke-linecap="round"/>
+  <!-- Top arrow (stronger oxidizing agent) -->
+  <polygon points="120,25 115,34 125,34" fill="#e11d48"/>
+  <!-- Bottom arrow (stronger reducing agent) -->
+  <polygon points="120,162 115,153 125,153" fill="#059669"/>
+  <!-- Benchmark horizontal bars -->
+  <!-- F2 (+2.87 V) -->
+  <circle cx="120" cy="44" r="4" fill="#e11d48"/>
+  <line x1="120" y1="44" x2="144" y2="44" stroke="#e11d48" stroke-width="2"/>
+  <text x="148" y="48" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#e11d48">F2 (+2.87 V)</text>
+  <!-- Cu2+ (+0.34 V) -->
+  <circle cx="120" cy="70" r="4" fill="#d97706"/>
+  <line x1="120" y1="70" x2="144" y2="70" stroke="#d97706" stroke-width="2"/>
+  <text x="148" y="74" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#d97706">Cu²⁺ (+0.34 V)</text>
+  <!-- H+ (0.00 V SHE Reference) -->
+  <rect x="86" y="88" width="68" height="18" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+  <text x="120" y="100" font-family="sans-serif" font-size="9" font-weight="700" fill="#2563eb" text-anchor="middle">H⁺ (0.00 V)</text>
+  <!-- Zn2+ (-0.76 V) -->
+  <circle cx="120" cy="122" r="4" fill="#0d9488"/>
+  <line x1="120" y1="122" x2="96" y2="122" stroke="#0d9488" stroke-width="2"/>
+  <text x="92" y="126" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0d9488" text-anchor="end">Zn²⁺ (−0.76 V)</text>
+  <!-- Li+ (-3.05 V) -->
+  <circle cx="120" cy="146" r="4" fill="#059669"/>
+  <line x1="120" y1="146" x2="96" y2="146" stroke="#059669" stroke-width="2"/>
+  <text x="92" y="150" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#059669" text-anchor="end">Li⁺ (−3.05 V)</text>
+  <!-- Side trend callouts -->
+  <text x="20" y="52" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#e11d48">Strongest</text>
+  <text x="20" y="62" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#e11d48">Oxidizer ↑</text>
+  <text x="220" y="135" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#059669" text-anchor="end">Strongest</text>
+  <text x="220" y="145" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#059669" text-anchor="end">Reducer ↓</text>
+  <!-- Footer -->
+  <text x="120" y="180" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#7c3aed" text-anchor="middle">SHE = 0 V   |   Higher E° → easier reduction</text>
+</svg>

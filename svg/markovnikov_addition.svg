@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">Markovnikov Addition (HBr)</text>
+  <!-- Reactant Propene + HBr -->
+  <rect x="20" y="30" width="200" height="34" rx="6" fill="#f0fdfa" stroke="#0d9488" stroke-width="1.6"/>
+  <text x="120" y="51" font-family="sans-serif" font-size="11" font-weight="700" fill="#1e293b" text-anchor="middle">CH3–CH=CH2  +  <tspan fill="#e11d48">H</tspan>–<tspan fill="#2563eb">Br</tspan></text>
+  <!-- Branch arrows to Major (left) and Minor (right) -->
+  <line x1="96" y1="64" x2="66" y2="88" stroke="#059669" stroke-width="2.4"/>
+  <polygon points="62,92 70,90 65,84" fill="#059669"/>
+  <line x1="144" y1="64" x2="174" y2="88" stroke="#d97706" stroke-width="1.8" stroke-dasharray="4,2"/>
+  <polygon points="178,92 175,84 170,90" fill="#d97706"/>
+  <!-- Major Product Card (via 2° carbocation) -->
+  <rect x="14" y="96" width="102" height="58" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="65" y="112" font-family="sans-serif" font-size="9" font-weight="700" fill="#059669" text-anchor="middle">MAJOR (via 2° C⁺)</text>
+  <text x="65" y="129" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#1e293b" text-anchor="middle">CH3–CH(<tspan fill="#2563eb">Br</tspan>)–CH2<tspan fill="#e11d48">H</tspan></text>
+  <text x="65" y="144" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#059669" text-anchor="middle">2-Bromopropane</text>
+  <!-- Minor Product Card (via 1° carbocation) -->
+  <rect x="124" y="96" width="102" height="58" rx="6" fill="#fefce8" stroke="#d97706" stroke-width="1.6"/>
+  <text x="175" y="112" font-family="sans-serif" font-size="9" font-weight="700" fill="#d97706" text-anchor="middle">MINOR (via 1° C⁺)</text>
+  <text x="175" y="129" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#1e293b" text-anchor="middle">CH3–CH2–CH2<tspan fill="#2563eb">Br</tspan></text>
+  <text x="175" y="144" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#d97706" text-anchor="middle">1-Bromopropane</text>
+  <!-- Rule & Peroxide Anti-Markovnikov note -->
+  <text x="120" y="168" font-family="sans-serif" font-size="9" font-weight="700" fill="#1e293b" text-anchor="middle">H adds to C with MORE H atoms (stable C⁺)</text>
+  <text x="120" y="182" font-family="sans-serif" font-size="9" font-weight="700" fill="#e11d48" text-anchor="middle">With HBr + Peroxide → Anti-Markovnikov!</text>
+</svg>

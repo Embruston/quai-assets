@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">Inverse Trig Principal Branches</text>
+  <!-- LEFT: y = sin⁻¹(x), Domain [-1,1], Range [-π/2, π/2] -->
+  <g transform="translate(64,96)">
+    <line x1="-44" y1="0" x2="44" y2="0" stroke="#1e293b" stroke-width="1.6"/>
+    <line x1="0" y1="48" x2="0" y2="-48" stroke="#1e293b" stroke-width="1.6"/>
+    <!-- Bounding box [-1,1] x [-π/2, π/2] -->
+    <rect x="-28" y="-38" width="56" height="76" fill="#eff6ff" fill-opacity="0.4" stroke="#2563eb" stroke-width="1" stroke-dasharray="3,2"/>
+    <path d="M-28,38 C-16,12 16,-12 28,-38" fill="none" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round"/>
+    <circle cx="-28" cy="38" r="2.8" fill="#2563eb"/><circle cx="28" cy="-38" r="2.8" fill="#2563eb"/>
+    <text x="0" y="-53" font-family="sans-serif" font-size="10" font-weight="700" fill="#2563eb" text-anchor="middle">y = sin⁻¹x</text>
+    <text x="3" y="-38" font-family="sans-serif" font-size="8" font-weight="700" fill="#1e293b">π/2</text>
+    <text x="-3" y="45" font-family="sans-serif" font-size="8" font-weight="700" fill="#1e293b" text-anchor="end">−π/2</text>
+    <text x="-31" y="10" font-family="sans-serif" font-size="8" font-weight="700" fill="#1e293b" text-anchor="end">−1</text>
+    <text x="31" y="10" font-family="sans-serif" font-size="8" font-weight="700" fill="#1e293b">1</text>
+    <text x="0" y="62" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#2563eb" text-anchor="middle">Range: [−π/2, π/2]</text>
+  </g>
+  <line x1="120" y1="36" x2="120" y2="162" stroke="#1e293b" stroke-width="1" stroke-dasharray="3,4" stroke-opacity="0.3"/>
+  <!-- RIGHT: y = cos⁻¹(x), Domain [-1,1], Range [0, π] -->
+  <g transform="translate(178,122)">
+    <line x1="-44" y1="0" x2="44" y2="0" stroke="#1e293b" stroke-width="1.6"/>
+    <line x1="0" y1="16" x2="0" y2="-74" stroke="#1e293b" stroke-width="1.6"/>
+    <rect x="-28" y="-64" width="56" height="64" fill="#f5f3ff" fill-opacity="0.45" stroke="#7c3aed" stroke-width="1" stroke-dasharray="3,2"/>
+    <path d="M-28,-64 C-14,-44 14,-20 28,0" fill="none" stroke="#7c3aed" stroke-width="2.6" stroke-linecap="round"/>
+    <circle cx="-28" cy="-64" r="2.8" fill="#7c3aed"/><circle cx="28" cy="0" r="2.8" fill="#7c3aed"/>
+    <text x="0" y="-79" font-family="sans-serif" font-size="10" font-weight="700" fill="#7c3aed" text-anchor="middle">y = cos⁻¹x</text>
+    <text x="4" y="-61" font-family="sans-serif" font-size="8" font-weight="700" fill="#1e293b">π</text>
+    <text x="4" y="-29" font-family="sans-serif" font-size="8" font-weight="700" fill="#1e293b">π/2</text>
+    <text x="-31" y="10" font-family="sans-serif" font-size="8" font-weight="700" fill="#1e293b" text-anchor="end">−1</text>
+    <text x="28" y="11" font-family="sans-serif" font-size="8" font-weight="700" fill="#1e293b" text-anchor="middle">1</text>
+    <text x="0" y="36" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#7c3aed" text-anchor="middle">Range: [0, π]</text>
+  </g>
+  <!-- Identity footer -->
+  <text x="120" y="180" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#059669" text-anchor="middle">sin⁻¹x + cos⁻¹x = π/2   for all x ∈ [−1, 1]</text>
+</svg>

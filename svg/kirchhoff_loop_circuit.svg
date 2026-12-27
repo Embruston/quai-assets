@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">Kirchhoff’s Laws (KCL &amp; KVL)</text>
+  <!-- Two-loop rectangle x=32..208, y=46..134 with middle branch at x=120 -->
+  <g stroke="#1e293b" stroke-width="2.2" fill="none">
+    <rect x="32" y="46" width="176" height="88"/>
+    <line x1="120" y1="46" x2="120" y2="134"/>
+  </g>
+  <!-- Battery E1 on left edge (32,84..96) -->
+  <line x1="20" y1="84" x2="44" y2="84" stroke="#059669" stroke-width="3"/>
+  <line x1="26" y1="96" x2="38" y2="96" stroke="#059669" stroke-width="3.6"/>
+  <rect x="29" y="86" width="6" height="8" fill="#ecfdf5"/>
+  <text x="18" y="94" font-family="sans-serif" font-size="10" font-weight="700" fill="#059669" text-anchor="end">E1</text>
+  <!-- Battery E2 on right edge (208,84..96) -->
+  <line x1="196" y1="84" x2="220" y2="84" stroke="#e11d48" stroke-width="3"/>
+  <line x1="202" y1="96" x2="214" y2="96" stroke="#e11d48" stroke-width="3.6"/>
+  <rect x="205" y="86" width="6" height="8" fill="#fef2f2"/>
+  <text x="223" y="94" font-family="sans-serif" font-size="10" font-weight="700" fill="#e11d48">E2</text>
+  <!-- Resistor boxes on top arms & middle -->
+  <rect x="60" y="40" width="32" height="12" rx="2" fill="#fefce8" stroke="#d97706" stroke-width="1.8"/>
+  <text x="76" y="34" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#d97706" text-anchor="middle">R1</text>
+  <rect x="148" y="40" width="32" height="12" rx="2" fill="#fefce8" stroke="#d97706" stroke-width="1.8"/>
+  <text x="164" y="34" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#d97706" text-anchor="middle">R2</text>
+  <rect x="114" y="74" width="12" height="32" rx="2" fill="#f0fdfa" stroke="#0d9488" stroke-width="1.8"/>
+  <text x="132" y="94" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0d9488">R3</text>
+  <!-- Loop arrows inside Loop 1 & Loop 2 -->
+  <path d="M62,102 A18,18 0 1,1 86,102" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+  <polygon points="88,106 81,100 89,98" fill="#2563eb"/>
+  <text x="74" y="96" font-family="sans-serif" font-size="9" font-weight="700" fill="#2563eb" text-anchor="middle">Loop 1</text>
+  <path d="M154,102 A18,18 0 1,1 178,102" fill="none" stroke="#7c3aed" stroke-width="1.8"/>
+  <polygon points="180,106 173,100 181,98" fill="#7c3aed"/>
+  <text x="166" y="96" font-family="sans-serif" font-size="9" font-weight="700" fill="#7c3aed" text-anchor="middle">Loop 2</text>
+  <!-- Junction dot & I1, I2, I3 -->
+  <circle cx="120" cy="46" r="3.4" fill="#e11d48"/>
+  <text x="120" y="34" font-family="sans-serif" font-size="9" font-weight="700" fill="#e11d48" text-anchor="middle">Node</text>
+  <text x="76" y="148" font-family="sans-serif" font-size="9" font-weight="700" fill="#2563eb" text-anchor="middle">I1 →</text>
+  <text x="164" y="148" font-family="sans-serif" font-size="9" font-weight="700" fill="#7c3aed" text-anchor="middle">← I2</text>
+  <!-- Footer KCL & KVL -->
+  <text x="120" y="166" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0d9488" text-anchor="middle">KCL (Charge):  I1 + I2 = I3  (ΣI = 0)</text>
+  <text x="120" y="181" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#1e293b" text-anchor="middle">KVL (Energy):  ΣΔV = 0 around closed loop</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">Optical Isomerism (Enantiomers)</text>
+  <!-- Central vertical mirror plane -->
+  <line x1="120" y1="30" x2="120" y2="148" stroke="#7c3aed" stroke-width="2.2" stroke-dasharray="6,3"/>
+  <text x="120" y="159" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#7c3aed" text-anchor="middle">Mirror Plane</text>
+  <!-- LEFT Enantiomer (center C at 66,94) -->
+  <g stroke="#1e293b" stroke-width="2.2">
+    <line x1="66" y1="94" x2="66" y2="48"/>
+    <line x1="66" y1="94" x2="34" y2="112"/>
+    <line x1="66" y1="94" x2="96" y2="114"/>
+  </g>
+  <polygon points="66,94 61,132 71,132" fill="#0d9488"/>
+  <circle cx="66" cy="94" r="10.5" fill="#fefce8" stroke="#1e293b" stroke-width="1.8"/>
+  <text x="66" y="98" font-family="sans-serif" font-size="10" font-weight="700" fill="#1e293b" text-anchor="middle">C*</text>
+  <circle cx="66" cy="48" r="8" fill="#fef2f2" stroke="#e11d48" stroke-width="1.8"/>
+  <text x="66" y="51" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#e11d48" text-anchor="middle">A</text>
+  <circle cx="34" cy="112" r="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+  <text x="34" y="115" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#2563eb" text-anchor="middle">B</text>
+  <circle cx="96" cy="114" r="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
+  <text x="96" y="117" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#059669" text-anchor="middle">D</text>
+  <text x="66" y="144" font-family="sans-serif" font-size="9" font-weight="700" fill="#0d9488" text-anchor="middle">E (front)</text>
+  <text x="58" y="34" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#2563eb" text-anchor="middle">d (+) Isomer</text>
+  <!-- RIGHT Enantiomer (mirror reflection around x=120 -> C* at 174,94) -->
+  <g stroke="#1e293b" stroke-width="2.2">
+    <line x1="174" y1="94" x2="174" y2="48"/>
+    <line x1="174" y1="94" x2="206" y2="112"/>
+    <line x1="174" y1="94" x2="144" y2="114"/>
+  </g>
+  <polygon points="174,94 169,132 179,132" fill="#0d9488"/>
+  <circle cx="174" cy="94" r="10.5" fill="#fefce8" stroke="#1e293b" stroke-width="1.8"/>
+  <text x="174" y="98" font-family="sans-serif" font-size="10" font-weight="700" fill="#1e293b" text-anchor="middle">C*</text>
+  <circle cx="174" cy="48" r="8" fill="#fef2f2" stroke="#e11d48" stroke-width="1.8"/>
+  <text x="174" y="51" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#e11d48" text-anchor="middle">A</text>
+  <circle cx="206" cy="112" r="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+  <text x="206" y="115" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#2563eb" text-anchor="middle">B</text>
+  <circle cx="144" cy="114" r="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
+  <text x="144" y="117" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#059669" text-anchor="middle">D</text>
+  <text x="174" y="144" font-family="sans-serif" font-size="9" font-weight="700" fill="#0d9488" text-anchor="middle">E (front)</text>
+  <text x="182" y="34" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#e11d48" text-anchor="middle">l (−) Isomer</text>
+  <!-- Footer -->
+  <text x="120" y="179" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#1e293b" text-anchor="middle">Non-superimposable mirror images (Chiral C*)</text>
+</svg>

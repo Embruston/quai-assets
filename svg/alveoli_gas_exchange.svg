@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">Alveolar Gas Exchange</text>
+  <!-- Alveolus air sac (top-center bulb) -->
+  <path d="M104,32 L104,50 A38,34 0 1,0 136,50 L136,32" fill="#eff6ff" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round"/>
+  <text x="120" y="76" font-family="sans-serif" font-size="10" font-weight="700" fill="#2563eb" text-anchor="middle">Alveolus (Air)</text>
+  <text x="120" y="89" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#1e293b" text-anchor="middle">pO2 = 104  |  pCO2 = 40</text>
+  <!-- Capillary wrapping below alveolus -->
+  <path d="M20,126 C64,126 78,128 120,128 C162,128 176,126 220,126" fill="none" stroke="#e11d48" stroke-width="19" stroke-linecap="round" stroke-opacity="0.18"/>
+  <path d="M20,117 C64,117 78,119 120,119 C162,119 176,117 220,117" fill="none" stroke="#2563eb" stroke-width="2.2"/>
+  <path d="M20,136 C64,136 78,138 120,138 C162,138 176,136 220,136" fill="none" stroke="#e11d48" stroke-width="2.2"/>
+  <!-- Red Blood Cells inside capillary -->
+  <ellipse cx="62" cy="127" rx="8" ry="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+  <ellipse cx="120" cy="128" rx="8" ry="5" fill="#fef2f2" stroke="#e11d48" stroke-width="1.6"/>
+  <ellipse cx="178" cy="127" rx="8" ry="5" fill="#fef2f2" stroke="#e11d48" stroke-width="1.8"/>
+  <!-- Diffusion arrows across thin respiratory membrane -->
+  <!-- O2 DOWN into blood -->
+  <line x1="106" y1="96" x2="106" y2="117" stroke="#059669" stroke-width="2.4"/>
+  <polygon points="106,123 102,115 110,115" fill="#059669"/>
+  <text x="98" y="110" font-family="sans-serif" font-size="9" font-weight="700" fill="#059669" text-anchor="end">O2</text>
+  <!-- CO2 UP into alveolus -->
+  <line x1="134" y1="120" x2="134" y2="99" stroke="#d97706" stroke-width="2.4"/>
+  <polygon points="134,93 130,101 138,101" fill="#d97706"/>
+  <text x="142" y="110" font-family="sans-serif" font-size="9" font-weight="700" fill="#d97706">CO2</text>
+  <!-- Blood flow cue -->
+  <text x="46" y="152" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#2563eb" text-anchor="middle">Deoxy. Blood →</text>
+  <text x="192" y="152" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#e11d48" text-anchor="middle">→ Oxy. Blood</text>
+  <text x="120" y="168" font-family="sans-serif" font-size="9" font-weight="700" fill="#7c3aed" text-anchor="middle">Simple Diffusion (high → low partial P)</text>
+  <text x="120" y="182" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#1e293b" text-anchor="middle">Thin 3-layer barrier (&lt; 1 mm total)</text>
+</svg>

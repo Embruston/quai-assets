@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">Young’s Double Slit (YDSE)</text>
+  <!-- Double-slit barrier at x=52: slits S1(52,68) and S2(52,120) -->
+  <g stroke="#1e293b" stroke-width="4.2" stroke-linecap="butt">
+    <line x1="52" y1="32" x2="52" y2="61"/>
+    <line x1="52" y1="75" x2="52" y2="113"/>
+    <line x1="52" y1="127" x2="52" y2="156"/>
+  </g>
+  <text x="45" y="72" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#2563eb" text-anchor="end">S1</text>
+  <text x="45" y="124" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#2563eb" text-anchor="end">S2</text>
+  <!-- Slit spacing d bracket -->
+  <line x1="25" y1="68" x2="25" y2="120" stroke="#7c3aed" stroke-width="1.4"/>
+  <text x="20" y="98" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#7c3aed" text-anchor="end">d</text>
+  <!-- Screen at x=196 -->
+  <line x1="196" y1="32" x2="196" y2="156" stroke="#1e293b" stroke-width="2.6"/>
+  <!-- Interference fringe bright/dark intensity bars on right of screen -->
+  <rect x="200" y="85" width="12" height="18" rx="2" fill="#d97706"/>
+  <rect x="200" y="55" width="10" height="14" rx="2" fill="#d97706" fill-opacity="0.8"/>
+  <rect x="200" y="119" width="10" height="14" rx="2" fill="#d97706" fill-opacity="0.8"/>
+  <text x="216" y="97" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#d97706">O</text>
+  <text x="216" y="65" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#e11d48">P</text>
+  <!-- Dashed center axis -->
+  <line x1="52" y1="94" x2="196" y2="94" stroke="#1e293b" stroke-width="1.1" stroke-dasharray="3,3" stroke-opacity="0.55"/>
+  <!-- Coherent rays meeting at P(196,62) -->
+  <line x1="52" y1="68" x2="196" y2="62" stroke="#2563eb" stroke-width="1.9"/>
+  <line x1="52" y1="120" x2="196" y2="62" stroke="#e11d48" stroke-width="1.9"/>
+  <!-- Path difference line Δx = d sinθ -->
+  <line x1="52" y1="68" x2="69" y2="112" stroke="#059669" stroke-width="1.8" stroke-dasharray="3,2"/>
+  <text x="72" y="128" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#059669">Δx = d sinθ</text>
+  <!-- Distance D bracket -->
+  <line x1="52" y1="158" x2="196" y2="158" stroke="#1e293b" stroke-width="1.4"/>
+  <polygon points="52,158 59,155 59,161" fill="#1e293b"/>
+  <polygon points="196,158 189,155 189,161" fill="#1e293b"/>
+  <text x="124" y="154" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#1e293b" text-anchor="middle">D (D ≫ d)</text>
+  <!-- Fringe width formula -->
+  <text x="120" y="180" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#7c3aed" text-anchor="middle">Fringe Width:  β = λD / d</text>
+</svg>

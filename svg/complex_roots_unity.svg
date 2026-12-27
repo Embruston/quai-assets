@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">Cube Roots of Unity (1, ω, ω²)</text>
+  <!-- Axes centered at (120, 92), unit circle R=52 -->
+  <line x1="48" y1="92" x2="192" y2="92" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="120" y1="154" x2="120" y2="30" stroke="#1e293b" stroke-width="1.6"/>
+  <circle cx="120" cy="92" r="52" fill="#f5f3ff" fill-opacity="0.35" stroke="#7c3aed" stroke-width="1.8" stroke-dasharray="4,3"/>
+  <!-- Equilateral triangle vertices: 1=(172,92), ω=(94,47), ω²=(94,137) -->
+  <polygon points="172,92 94,47 94,137" fill="#eff6ff" fill-opacity="0.6" stroke="#2563eb" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Angle 120° arc -->
+  <path d="M138,92 A18,18 0 0,0 111,76" fill="none" stroke="#d97706" stroke-width="1.8"/>
+  <text x="135" y="75" font-family="sans-serif" font-size="9" font-weight="700" fill="#d97706">120°</text>
+  <!-- Root dots -->
+  <circle cx="172" cy="92" r="4.2" fill="#059669" stroke="#1e293b" stroke-width="1"/>
+  <circle cx="94" cy="47" r="4.2" fill="#e11d48" stroke="#1e293b" stroke-width="1"/>
+  <circle cx="94" cy="137" r="4.2" fill="#2563eb" stroke="#1e293b" stroke-width="1"/>
+  <!-- Labels -->
+  <text x="180" y="88" font-family="sans-serif" font-size="11" font-weight="700" fill="#059669">1</text>
+  <text x="86" y="42" font-family="sans-serif" font-size="11" font-weight="700" fill="#e11d48" text-anchor="end">ω (2π/3)</text>
+  <text x="86" y="148" font-family="sans-serif" font-size="11" font-weight="700" fill="#2563eb" text-anchor="end">ω² (4π/3)</text>
+  <text x="196" y="96" font-family="sans-serif" font-size="9" font-weight="700" fill="#1e293b">Re</text>
+  <text x="126" y="34" font-family="sans-serif" font-size="9" font-weight="700" fill="#1e293b">Im</text>
+  <!-- Properties footer -->
+  <text x="120" y="168" font-family="sans-serif" font-size="10" font-weight="700" fill="#7c3aed" text-anchor="middle">1 + ω + ω² = 0   |   ω³ = 1</text>
+  <text x="120" y="182" font-family="sans-serif" font-size="9" font-weight="700" fill="#1e293b" text-anchor="middle">ω = (−1 + i√3) / 2   |   Equilateral Δ on |z|=1</text>
+</svg>

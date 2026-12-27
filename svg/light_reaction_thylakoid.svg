@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">Light Reaction (Thylakoid Z-Scheme)</text>
+  <!-- Thylakoid membrane bar -->
+  <rect x="16" y="76" width="208" height="44" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="114" y="68" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#059669" text-anchor="middle">Stroma</text>
+  <text x="26" y="133" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#2563eb">Lumen (H⁺ high)</text>
+  <!-- Photosystem II (P680) -->
+  <rect x="34" y="68" width="46" height="58" rx="8" fill="#fefce8" stroke="#d97706" stroke-width="2"/>
+  <text x="57" y="94" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#d97706" text-anchor="middle">PS II</text>
+  <text x="57" y="106" font-family="sans-serif" font-size="8" font-weight="700" fill="#1e293b" text-anchor="middle">P680</text>
+  <!-- Electron transport chain Cyt b6f -->
+  <circle cx="114" cy="98" r="14" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+  <text x="114" y="101" font-family="sans-serif" font-size="8" font-weight="700" fill="#2563eb" text-anchor="middle">ETC</text>
+  <!-- Photosystem I (P700) -->
+  <rect x="148" y="68" width="46" height="58" rx="8" fill="#f0fdfa" stroke="#0d9488" stroke-width="2"/>
+  <text x="171" y="94" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#0d9488" text-anchor="middle">PS I</text>
+  <text x="171" y="106" font-family="sans-serif" font-size="8" font-weight="700" fill="#1e293b" text-anchor="middle">P700</text>
+  <!-- Electron flow arrows -->
+  <line x1="80" y1="86" x2="98" y2="92" stroke="#e11d48" stroke-width="2"/>
+  <polygon points="103,94 95,95 97,88" fill="#e11d48"/>
+  <line x1="128" y1="98" x2="142" y2="92" stroke="#e11d48" stroke-width="2"/>
+  <polygon points="148,90 140,89 142,96" fill="#e11d48"/>
+  <!-- Sunlight photons -->
+  <line x1="40" y1="36" x2="52" y2="62" stroke="#d97706" stroke-width="2" stroke-dasharray="3,2"/>
+  <polygon points="55,67 48,61 55,58" fill="#d97706"/>
+  <line x1="154" y1="36" x2="166" y2="62" stroke="#d97706" stroke-width="2" stroke-dasharray="3,2"/>
+  <polygon points="169,67 162,61 169,58" fill="#d97706"/>
+  <text x="42" y="32" font-family="sans-serif" font-size="8" font-weight="700" fill="#d97706" text-anchor="middle">Light</text>
+  <text x="156" y="32" font-family="sans-serif" font-size="8" font-weight="700" fill="#d97706" text-anchor="middle">Light</text>
+  <!-- Photolysis of water at PS II lumen -->
+  <text x="66" y="149" font-family="sans-serif" font-size="8.2" font-weight="700" fill="#2563eb" text-anchor="middle">H2O → 2H⁺ + ½O2 + 2e⁻</text>
+  <!-- NADPH output -->
+  <line x1="184" y1="68" x2="200" y2="52" stroke="#7c3aed" stroke-width="2"/>
+  <polygon points="204,48 196,51 201,56" fill="#7c3aed"/>
+  <text x="206" y="45" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#7c3aed" text-anchor="middle">NADPH</text>
+  <!-- ATP Synthase output -->
+  <text x="176" y="149" font-family="sans-serif" font-size="8.2" font-weight="700" fill="#059669" text-anchor="middle">ADP + Pi → ATP</text>
+  <!-- Footer -->
+  <text x="120" y="170" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#059669" text-anchor="middle">Outputs: ATP, NADPH, and O2 gas</text>
+  <text x="120" y="183" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#1e293b" text-anchor="middle">Occurs on Thylakoid Membrane (Grana)</text>
+</svg>

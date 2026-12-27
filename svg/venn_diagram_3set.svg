@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">Venn Diagram (3 Sets A, B, C)</text>
+  <!-- Universal set rectangle U -->
+  <rect x="24" y="26" width="192" height="126" rx="8" fill="#fefce8" fill-opacity="0.3" stroke="#1e293b" stroke-width="1.8"/>
+  <text x="34" y="41" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#1e293b">U</text>
+  <!-- 3 mutually overlapping circles -->
+  <circle cx="98" cy="76" r="36" fill="#eff6ff" fill-opacity="0.6" stroke="#2563eb" stroke-width="2.2"/>
+  <circle cx="142" cy="76" r="36" fill="#ecfdf5" fill-opacity="0.6" stroke="#059669" stroke-width="2.2"/>
+  <circle cx="120" cy="110" r="36" fill="#fef2f2" fill-opacity="0.55" stroke="#e11d48" stroke-width="2.2"/>
+  <!-- Outer set labels -->
+  <text x="79" y="64" font-family="sans-serif" font-size="12" font-weight="700" fill="#2563eb" text-anchor="middle">A</text>
+  <text x="161" y="64" font-family="sans-serif" font-size="12" font-weight="700" fill="#059669" text-anchor="middle">B</text>
+  <text x="120" y="135" font-family="sans-serif" font-size="12" font-weight="700" fill="#e11d48" text-anchor="middle">C</text>
+  <!-- Pairwise overlap hints -->
+  <text x="120" y="61" font-family="sans-serif" font-size="7.5" font-weight="700" fill="#0d9488" text-anchor="middle">A∩B</text>
+  <text x="93" y="102" font-family="sans-serif" font-size="7.5" font-weight="700" fill="#7c3aed" text-anchor="middle">A∩C</text>
+  <text x="147" y="102" font-family="sans-serif" font-size="7.5" font-weight="700" fill="#d97706" text-anchor="middle">B∩C</text>
+  <!-- Triple intersection center -->
+  <text x="120" y="89" font-family="sans-serif" font-size="7.5" font-weight="700" fill="#1e293b" text-anchor="middle">A∩B∩C</text>
+  <!-- Inclusion-Exclusion footer -->
+  <text x="120" y="168" font-family="sans-serif" font-size="9" font-weight="700" fill="#1e293b" text-anchor="middle">n(A∪B∪C) = Σn(A) − Σn(A∩B) + n(A∩B∩C)</text>
+  <text x="120" y="182" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#7c3aed" text-anchor="middle">Inclusion–Exclusion Principle (7 regions inside)</text>
+</svg>

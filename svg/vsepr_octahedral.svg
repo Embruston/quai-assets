@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">VSEPR: Octahedral (SF6)</text>
+  <!-- Central equatorial square plane (perspective parallelogram) -->
+  <!-- Back-left(90,78), Back-right(170,78), Front-right(150,112), Front-left(70,112) -->
+  <polygon points="90,78 170,78 150,112 70,112" fill="#f0fdfa" fill-opacity="0.7" stroke="#0d9488" stroke-width="1.3" stroke-dasharray="3,2"/>
+  <!-- 3D octahedron edges to top/bottom apices -->
+  <g stroke="#7c3aed" stroke-width="1" stroke-dasharray="3,3" stroke-opacity="0.4">
+    <line x1="120" y1="36" x2="70" y2="112"/><line x1="120" y1="36" x2="150" y2="112"/>
+    <line x1="120" y1="36" x2="90" y2="78"/><line x1="120" y1="36" x2="170" y2="78"/>
+    <line x1="120" y1="154" x2="70" y2="112"/><line x1="120" y1="154" x2="150" y2="112"/>
+    <line x1="120" y1="154" x2="90" y2="78"/><line x1="120" y1="154" x2="170" y2="78"/>
+  </g>
+  <!-- Bonds from S(120,95) -->
+  <line x1="120" y1="95" x2="120" y2="36" stroke="#1e293b" stroke-width="2.6"/>
+  <line x1="120" y1="95" x2="120" y2="154" stroke="#1e293b" stroke-width="2.6"/>
+  <line x1="120" y1="95" x2="90" y2="78" stroke="#1e293b" stroke-width="1.8" stroke-dasharray="3,2"/>
+  <line x1="120" y1="95" x2="170" y2="78" stroke="#1e293b" stroke-width="1.8" stroke-dasharray="3,2"/>
+  <polygon points="120,95 66,109 73,116" fill="#0d9488"/>
+  <polygon points="120,95 147,116 154,109" fill="#0d9488"/>
+  <!-- 90° angle mark -->
+  <polyline points="120,76 132,76 132,88" fill="none" stroke="#e11d48" stroke-width="1.5"/>
+  <text x="142" y="65" font-family="sans-serif" font-size="10" font-weight="700" fill="#e11d48">90°</text>
+  <!-- Central Sulfur atom -->
+  <circle cx="120" cy="95" r="12.5" fill="#fefce8" stroke="#d97706" stroke-width="2.2"/>
+  <text x="120" y="99" font-family="sans-serif" font-size="11" font-weight="700" fill="#d97706" text-anchor="middle">S</text>
+  <!-- 6 Fluorine atoms -->
+  <g fill="#ecfdf5" stroke="#059669" stroke-width="1.8">
+    <circle cx="120" cy="36" r="9"/><circle cx="120" cy="154" r="9"/>
+    <circle cx="90" cy="78" r="8.5"/><circle cx="170" cy="78" r="8.5"/>
+    <circle cx="70" cy="112" r="9"/><circle cx="150" cy="112" r="9"/>
+  </g>
+  <g font-family="sans-serif" font-size="9.5" font-weight="700" fill="#059669" text-anchor="middle">
+    <text x="120" y="40">F</text><text x="120" y="158">F</text>
+    <text x="90" y="82">F</text><text x="170" y="82">F</text>
+    <text x="70" y="116">F</text><text x="150" y="116">F</text>
+  </g>
+  <!-- Footer -->
+  <text x="120" y="180" font-family="sans-serif" font-size="10" font-weight="700" fill="#1e293b" text-anchor="middle">sp³d² Hybridized   |   AB6   |   All 90°</text>
+</svg>

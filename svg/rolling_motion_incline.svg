@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">Pure Rolling Down an Incline</text>
+  <!-- Wedge: (30,148) to (198,148) to (198,58) -->
+  <polygon points="30,148 198,148 198,58" fill="#f5f3ff" fill-opacity="0.45" stroke="#1e293b" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Height h indicator on right -->
+  <text x="205" y="106" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#059669">h</text>
+  <!-- Angle θ -->
+  <path d="M68,148 A38,38 0 0,0 63,130" fill="none" stroke="#7c3aed" stroke-width="1.8"/>
+  <text x="73" y="141" font-family="sans-serif" font-size="10" font-weight="700" fill="#7c3aed">θ</text>
+  <!-- Rolling disk/sphere resting on slope at center (124,78), R=20 -->
+  <circle cx="124" cy="78" r="20" fill="#eff6ff" stroke="#2563eb" stroke-width="2.4"/>
+  <line x1="124" y1="58" x2="124" y2="98" stroke="#2563eb" stroke-width="1" stroke-opacity="0.4"/>
+  <line x1="104" y1="78" x2="144" y2="78" stroke="#2563eb" stroke-width="1" stroke-opacity="0.4"/>
+  <circle cx="124" cy="78" r="2.8" fill="#1e293b"/>
+  <!-- Rotation arrow ω (CCW rolling down-left) -->
+  <path d="M108,54 A28,28 0 0,0 97,72" fill="none" stroke="#7c3aed" stroke-width="2"/>
+  <polygon points="96,77 94,69 101,71" fill="#7c3aed"/>
+  <text x="90" y="54" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#7c3aed" text-anchor="end">ω</text>
+  <!-- Static friction f up the slope at contact point (133,96) -->
+  <line x1="133" y1="96" x2="170" y2="76" stroke="#d97706" stroke-width="2.4"/>
+  <polygon points="176,73 166,74 170,81" fill="#d97706"/>
+  <text x="171" y="65" font-family="sans-serif" font-size="10" font-weight="700" fill="#d97706">f (static)</text>
+  <!-- mg downward -->
+  <line x1="124" y1="78" x2="124" y2="128" stroke="#e11d48" stroke-width="2.2"/>
+  <polygon points="124,135 120,126 128,126" fill="#e11d48"/>
+  <text x="115" y="136" font-family="sans-serif" font-size="10" font-weight="700" fill="#e11d48" text-anchor="end">mg</text>
+  <!-- v = ωR arrow down slope -->
+  <line x1="104" y1="88" x2="72" y2="105" stroke="#2563eb" stroke-width="2.2"/>
+  <polygon points="66,108 75,107 71,100" fill="#2563eb"/>
+  <text x="68" y="96" font-family="sans-serif" font-size="10" font-weight="700" fill="#2563eb" text-anchor="end">v=ωR</text>
+  <!-- Formulas -->
+  <text x="120" y="167" font-family="sans-serif" font-size="10" font-weight="700" fill="#1e293b" text-anchor="middle">a = g sinθ / (1 + I / mR²)</text>
+  <text x="120" y="182" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#059669" text-anchor="middle">Sphere fastest  &gt;  Disc  &gt;  Ring</text>
+</svg>

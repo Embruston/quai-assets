@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">Electric Dipole Field Lines</text>
+  <!-- Field lines from +q (72,96) to -q (168,96) -->
+  <g fill="none" stroke="#2563eb" stroke-width="1.8">
+    <line x1="85" y1="96" x2="155" y2="96"/>
+    <path d="M80,86 Q120,56 160,86"/>
+    <path d="M80,106 Q120,136 160,106"/>
+    <path d="M74,83 C92,28 148,28 166,83"/>
+    <path d="M74,109 C92,164 148,164 166,109"/>
+    <path d="M62,88 C36,68 32,42 54,32"/>
+    <path d="M62,104 C36,124 32,150 54,160"/>
+    <path d="M178,88 C204,68 208,42 186,32"/>
+    <path d="M178,104 C204,124 208,150 186,160"/>
+  </g>
+  <!-- Direction arrowheads (+ to -) -->
+  <g fill="#2563eb">
+    <polygon points="124,96 116,92.5 116,99.5"/>
+    <polygon points="124,71 116,67.5 116,74.5"/>
+    <polygon points="124,121 116,117.5 116,124.5"/>
+    <polygon points="124,42 116,38.5 116,45.5"/>
+    <polygon points="124,150 116,146.5 116,153.5"/>
+  </g>
+  <!-- Charges +q and -q -->
+  <circle cx="72" cy="96" r="13" fill="#fef2f2" stroke="#e11d48" stroke-width="2.2"/>
+  <text x="72" y="101" font-family="sans-serif" font-size="11" font-weight="700" fill="#e11d48" text-anchor="middle">+q</text>
+  <circle cx="168" cy="96" r="13" fill="#eff6ff" stroke="#2563eb" stroke-width="2.2"/>
+  <text x="168" y="101" font-family="sans-serif" font-size="11" font-weight="700" fill="#2563eb" text-anchor="middle">−q</text>
+  <!-- Dipole moment arrow p (-q to +q!) -->
+  <line x1="152" y1="166" x2="88" y2="166" stroke="#059669" stroke-width="2.4"/>
+  <polygon points="82,166 90,162 90,170" fill="#059669"/>
+  <text x="120" y="162" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#059669" text-anchor="middle">p (−q → +q)</text>
+  <!-- Footer -->
+  <text x="120" y="182" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#7c3aed" text-anchor="middle">p = q · 2a   |   E<tspan font-size="7" dy="2">axial</tspan><tspan font-size="9.5" dy="-2"> = 2 E</tspan><tspan font-size="7" dy="2">eq</tspan><tspan font-size="9.5" dy="-2">  (far field)</tspan></text>
+</svg>

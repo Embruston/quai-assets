@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">Mean Value &amp; Rolle’s Theorem</text>
+  <!-- Axes -->
+  <line x1="28" y1="142" x2="214" y2="142" stroke="#1e293b" stroke-width="1.9"/>
+  <polygon points="220,142 211,138.5 211,145.5" fill="#1e293b"/>
+  <line x1="34" y1="150" x2="34" y2="30" stroke="#1e293b" stroke-width="1.9"/>
+  <polygon points="34,24 30.5,33 37.5,33" fill="#1e293b"/>
+  <!-- Secant line AB from A(56,118) to B(188,68): slope = -50/132 = -0.3788 -->
+  <line x1="56" y1="118" x2="188" y2="68" stroke="#059669" stroke-width="2" stroke-dasharray="5,3"/>
+  <!-- Curve arching ABOVE secant: M(56,118) Q(112,30) E(188,68) -->
+  <!-- Exact parallel tangent point where dy/dx = -0.3788: -->
+  <!-- B'(t) = 2(1-t)(56,-88) + 2t(76,38) = (112+40t, -176+252t) -->
+  <!-- Solve (-176+252t)/(112+40t) = -0.3788 => -176+252t = -42.4-15.2t => 267.2t = 133.6 => t=0.50! -->
+  <!-- Exact midpoint C at t=0.5: x=0.25*56+0.5*112+0.25*188=117, y=0.25*118+0.5*30+0.25*68=61.5 -->
+  <path d="M56,118 Q112,30 188,68" fill="none" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round"/>
+  <!-- Parallel tangent line at C(117,61.5) with slope -0.3788: Δx=±46 -> Δy=∓17.4 -->
+  <line x1="71" y1="79" x2="163" y2="44" stroke="#e11d48" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- Vertical dashed drops a, c, b -->
+  <g stroke="#7c3aed" stroke-width="1.2" stroke-dasharray="3,2">
+    <line x1="56" y1="118" x2="56" y2="142"/>
+    <line x1="117" y1="62" x2="117" y2="142"/>
+    <line x1="188" y1="68" x2="188" y2="142"/>
+  </g>
+  <!-- Dots -->
+  <circle cx="56" cy="118" r="3.6" fill="#059669"/>
+  <circle cx="188" cy="68" r="3.6" fill="#059669"/>
+  <circle cx="117" cy="61.5" r="4" fill="#e11d48" stroke="#1e293b" stroke-width="1"/>
+  <!-- Labels -->
+  <text x="56" y="155" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#7c3aed" text-anchor="middle">a</text>
+  <text x="117" y="155" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#e11d48" text-anchor="middle">c</text>
+  <text x="188" y="155" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#7c3aed" text-anchor="middle">b</text>
+  <text x="120" y="42" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#e11d48" text-anchor="middle">Tangent ∥ Secant</text>
+  <text x="136" y="103" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#059669" text-anchor="middle">Secant</text>
+  <!-- Formula footer -->
+  <text x="120" y="170" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#1e293b" text-anchor="middle">LMVT:  f'(c) = (f(b) − f(a)) / (b − a)</text>
+  <text x="120" y="183" font-family="sans-serif" font-size="9" font-weight="700" fill="#7c3aed" text-anchor="middle">Rolle’s: if f(a) = f(b), then f'(c) = 0</text>
+</svg>

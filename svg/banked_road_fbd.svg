@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">Banked Road (No Friction)</text>
+  <!-- Wedge angle ~26 deg: (32,148) to (198,148) to (198,66) -->
+  <polygon points="32,148 198,148 198,66" fill="#fefce8" fill-opacity="0.55" stroke="#1e293b" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Angle θ -->
+  <path d="M72,148 A40,40 0 0,0 68,130" fill="none" stroke="#7c3aed" stroke-width="1.8"/>
+  <text x="77" y="142" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#7c3aed">θ</text>
+  <!-- Car block resting on slope at (118,105) rotated -26.3° -->
+  <g transform="translate(118,105) rotate(-26.3)">
+    <rect x="-20" y="-22" width="40" height="22" rx="3" fill="#eff6ff" stroke="#1e293b" stroke-width="2"/>
+    <text x="0" y="-8" font-family="sans-serif" font-size="10" font-weight="700" fill="#1e293b" text-anchor="middle">m</text>
+  </g>
+  <!-- Center of mass (113,95) -->
+  <circle cx="113" cy="95" r="2.5" fill="#1e293b"/>
+  <!-- Vertical dashed reference through CM -->
+  <line x1="113" y1="34" x2="113" y2="95" stroke="#1e293b" stroke-width="1.2" stroke-dasharray="3,2" stroke-opacity="0.55"/>
+  <!-- Normal N perpendicular to slope: u=(-0.443,-0.896) from (113,95) to (87,42) -->
+  <line x1="113" y1="95" x2="90" y2="48" stroke="#059669" stroke-width="2.6"/>
+  <polygon points="86,41 86,51 95,47" fill="#059669"/>
+  <text x="79" y="44" font-family="sans-serif" font-size="11" font-weight="700" fill="#059669" text-anchor="end">N</text>
+  <!-- N cosθ vertical upward (113,95) -> (113,42) -->
+  <line x1="113" y1="95" x2="113" y2="48" stroke="#2563eb" stroke-width="2" stroke-dasharray="4,2"/>
+  <polygon points="113,41 109,50 117,50" fill="#2563eb"/>
+  <text x="121" y="44" font-family="sans-serif" font-size="10" font-weight="700" fill="#2563eb">N cosθ</text>
+  <!-- Angle θ between N and vertical -->
+  <path d="M113,68 A27,27 0 0,0 101,71" fill="none" stroke="#7c3aed" stroke-width="1.6"/>
+  <text x="104" y="64" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#7c3aed" text-anchor="end">θ</text>
+  <!-- N sinθ horizontal leftward (towards center of curve) -->
+  <line x1="113" y1="95" x2="62" y2="95" stroke="#d97706" stroke-width="2.4"/>
+  <polygon points="55,95 64,90 64,100" fill="#d97706"/>
+  <text x="58" y="86" font-family="sans-serif" font-size="10" font-weight="700" fill="#d97706" text-anchor="middle">N sinθ</text>
+  <!-- Weight mg downward -->
+  <line x1="113" y1="95" x2="113" y2="152" stroke="#e11d48" stroke-width="2.6"/>
+  <polygon points="113,159 108,149 118,149" fill="#e11d48"/>
+  <text x="122" y="161" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#e11d48">mg</text>
+  <!-- Right angle mark on wedge -->
+  <polyline points="188,148 188,138 198,138" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+  <!-- Formula footer -->
+  <text x="120" y="180" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#1e293b" text-anchor="middle">tanθ = v² / (rg)   |   v = √(rg tanθ)</text>
+</svg>

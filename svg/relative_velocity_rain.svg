@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">Relative Velocity: Rain–Man</text>
+  <!-- Vector triangle: vr down (128,44)->(128,124), -vm left (128,124)->(72,124), vrm diag (128,44)->(72,124) -->
+  <!-- Background faint rain streaks parallel to vrm -->
+  <g stroke="#2563eb" stroke-width="1.2" stroke-opacity="0.35" stroke-dasharray="4,4">
+    <line x1="60" y1="36" x2="30" y2="79"/>
+    <line x1="176" y1="40" x2="146" y2="83"/>
+    <line x1="206" y1="54" x2="176" y2="97"/>
+  </g>
+  <!-- Ground line -->
+  <line x1="24" y1="150" x2="216" y2="150" stroke="#1e293b" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- Shaded right triangle -->
+  <polygon points="128,44 128,124 72,124" fill="#eff6ff" fill-opacity="0.7"/>
+  <!-- vr (vertical down) -->
+  <line x1="128" y1="44" x2="128" y2="116" stroke="#2563eb" stroke-width="2.6"/>
+  <polygon points="128,124 123,114 133,114" fill="#2563eb"/>
+  <text x="136" y="88" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#2563eb">v<tspan font-size="7.5" dy="2">r</tspan><tspan font-size="10.5" dy="-2"> (rain)</tspan></text>
+  <!-- -vm (left) -->
+  <line x1="128" y1="124" x2="80" y2="124" stroke="#d97706" stroke-width="2.6"/>
+  <polygon points="72,124 82,119 82,129" fill="#d97706"/>
+  <text x="100" y="139" font-family="sans-serif" font-size="10" font-weight="700" fill="#d97706" text-anchor="middle">−v<tspan font-size="7.5" dy="2">m</tspan></text>
+  <!-- vrm resultant (down-left) -->
+  <line x1="128" y1="44" x2="77" y2="117" stroke="#e11d48" stroke-width="2.8"/>
+  <polygon points="72,124 74,113 82,118" fill="#e11d48"/>
+  <text x="90" y="79" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#e11d48" text-anchor="end">v<tspan font-size="7.5" dy="2">r,m</tspan></text>
+  <!-- +vm man walking right -->
+  <line x1="142" y1="124" x2="188" y2="124" stroke="#059669" stroke-width="2.4"/>
+  <polygon points="196,124 186,119 186,129" fill="#059669"/>
+  <text x="169" y="139" font-family="sans-serif" font-size="10" font-weight="700" fill="#059669" text-anchor="middle">+v<tspan font-size="7.5" dy="2">m</tspan></text>
+  <!-- Umbrella tilt icon on right -->
+  <g transform="translate(186,62) rotate(35)">
+    <path d="M-16,0 A16,12 0 0,1 16,0 Z" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.8"/>
+    <line x1="0" y1="0" x2="0" y2="18" stroke="#1e293b" stroke-width="1.8"/>
+  </g>
+  <text x="196" y="101" font-family="sans-serif" font-size="9" font-weight="700" fill="#7c3aed" text-anchor="middle">Hold at θ</text>
+  <!-- Angle θ arc at apex (128,44) -->
+  <path d="M128,74 A30,30 0 0,1 111,68" fill="none" stroke="#7c3aed" stroke-width="1.8"/>
+  <text x="118" y="83" font-family="sans-serif" font-size="10" font-weight="700" fill="#7c3aed" text-anchor="end">θ</text>
+  <!-- Right angle mark -->
+  <polyline points="120,124 120,116 128,116" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+  <!-- Formula footer -->
+  <text x="120" y="168" font-family="sans-serif" font-size="10" font-weight="700" fill="#1e293b" text-anchor="middle">v<tspan font-size="7.5" dy="2">r,m</tspan><tspan font-size="10" dy="-2"> = v</tspan><tspan font-size="7.5" dy="2">r</tspan><tspan font-size="10" dy="-2"> − v</tspan><tspan font-size="7.5" dy="2">m</tspan><tspan font-size="10" dy="-2">   |   tanθ = v</tspan><tspan font-size="7.5" dy="2">m</tspan><tspan font-size="10" dy="-2"> / v</tspan><tspan font-size="7.5" dy="2">r</tspan></text>
+  <text x="120" y="182" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#059669" text-anchor="middle">Tilt umbrella forward by θ from vertical</text>
+</svg>

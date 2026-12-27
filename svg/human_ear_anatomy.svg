@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">Human Ear (3 Regions)</text>
+  <!-- Outer / Middle / Inner zone divider lines -->
+  <line x1="88" y1="30" x2="88" y2="154" stroke="#1e293b" stroke-width="1" stroke-dasharray="3,3" stroke-opacity="0.35"/>
+  <line x1="146" y1="30" x2="146" y2="154" stroke="#1e293b" stroke-width="1" stroke-dasharray="3,3" stroke-opacity="0.35"/>
+  <!-- Outer Ear: Pinna + Auditory Canal -->
+  <path d="M24,64 C16,86 18,118 32,126 C40,128 42,116 36,108 L80,108 L80,82 L36,82 C44,68 34,54 24,64 Z"
+        fill="#fefce8" stroke="#d97706" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Tympanic Membrane (Eardrum) -->
+  <ellipse cx="88" cy="95" rx="4.5" ry="15" transform="rotate(-12,88,95)" fill="#fef2f2" stroke="#e11d48" stroke-width="2.2"/>
+  <!-- Middle Ear: Ossicles (Malleus, Incus, Stapes) -->
+  <g stroke="#2563eb" stroke-width="3" stroke-linecap="round" fill="none">
+    <path d="M92,88 L108,82"/>
+    <path d="M108,82 L120,94 L132,90"/>
+    <ellipse cx="137" cy="92" rx="6" ry="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+  </g>
+  <!-- Eustachian Tube dropping down from middle ear -->
+  <path d="M114,114 L106,148 L116,148 L124,114" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <!-- Inner Ear: Semicircular Canals + Spiral Cochlea -->
+  <g fill="none" stroke="#7c3aed" stroke-width="3.2" stroke-linecap="round">
+    <path d="M158,76 A11,11 0 1,1 174,64"/>
+    <path d="M150,82 A10,12 0 1,1 162,72"/>
+  </g>
+  <!-- Spiral Cochlea -->
+  <path d="M168,94 C182,88 196,98 190,114 C184,128 164,128 160,114 C158,104 170,100 176,108 C180,114 172,118 169,113"
+        fill="#f5f3ff" stroke="#7c3aed" stroke-width="2.6" stroke-linecap="round"/>
+  <!-- Region Headers -->
+  <text x="52" y="38" font-family="sans-serif" font-size="9" font-weight="700" fill="#d97706" text-anchor="middle">Outer Ear</text>
+  <text x="117" y="38" font-family="sans-serif" font-size="9" font-weight="700" fill="#2563eb" text-anchor="middle">Middle Ear</text>
+  <text x="184" y="38" font-family="sans-serif" font-size="9" font-weight="700" fill="#7c3aed" text-anchor="middle">Inner Ear</text>
+  <!-- Part Labels -->
+  <text x="54" y="138" font-family="sans-serif" font-size="8" font-weight="700" fill="#d97706" text-anchor="middle">Pinna &amp; Canal</text>
+  <text x="86" y="122" font-family="sans-serif" font-size="7.5" font-weight="700" fill="#e11d48" text-anchor="middle">Eardrum</text>
+  <text x="117" y="69" font-family="sans-serif" font-size="8" font-weight="700" fill="#2563eb" text-anchor="middle">M–I–S</text>
+  <text x="176" y="140" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#7c3aed" text-anchor="middle">Cochlea</text>
+  <text x="198" y="68" font-family="sans-serif" font-size="7.5" font-weight="700" fill="#059669" text-anchor="middle">Balance</text>
+  <!-- Footer -->
+  <text x="120" y="168" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#1e293b" text-anchor="middle">Cochlea (Organ of Corti): Hearing</text>
+  <text x="120" y="182" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#059669" text-anchor="middle">Semicircular Canals &amp; Vestibule: Balance</text>
+</svg>

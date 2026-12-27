@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">Ideal Transformer (Step-Up)</text>
+  <!-- Soft iron laminated rectangular frame core with window -->
+  <path d="M58,42 H182 V146 H58 Z M84,66 V122 H156 V66 Z" fill="#eff6ff" fill-rule="evenodd" stroke="#1e293b" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Magnetic flux loop Φ dashed inside core -->
+  <rect x="71" y="54" width="98" height="80" rx="6" fill="none" stroke="#7c3aed" stroke-width="1.4" stroke-dasharray="5,3"/>
+  <polygon points="124,54 116,50.5 116,57.5" fill="#7c3aed"/>
+  <text x="120" y="48" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#7c3aed" text-anchor="middle">AC Flux Φ</text>
+  <!-- Primary Coil (left, 4 turns Np) -->
+  <g fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round">
+    <path d="M52,66 C74,66 74,78 52,78"/>
+    <path d="M52,78 C74,78 74,90 52,90"/>
+    <path d="M52,90 C74,90 74,102 52,102"/>
+    <path d="M52,102 C74,102 74,114 52,114"/>
+  </g>
+  <line x1="26" y1="66" x2="52" y2="66" stroke="#2563eb" stroke-width="2.2"/>
+  <line x1="26" y1="114" x2="52" y2="114" stroke="#2563eb" stroke-width="2.2"/>
+  <text x="24" y="94" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#2563eb" text-anchor="end">V<tspan font-size="7.5" dy="2">p</tspan></text>
+  <text x="71" y="138" font-family="sans-serif" font-size="9" font-weight="700" fill="#2563eb" text-anchor="middle">N<tspan font-size="7" dy="2">p</tspan></text>
+  <!-- Secondary Coil (right, 6 turns Ns > Np) -->
+  <g fill="none" stroke="#e11d48" stroke-width="2.6" stroke-linecap="round">
+    <path d="M188,62 C166,62 166,72 188,72"/>
+    <path d="M188,72 C166,72 166,82 188,82"/>
+    <path d="M188,82 C166,82 166,92 188,92"/>
+    <path d="M188,92 C166,92 166,102 188,102"/>
+    <path d="M188,102 C166,102 166,112 188,112"/>
+    <path d="M188,112 C166,112 166,122 188,122"/>
+  </g>
+  <line x1="188" y1="62" x2="214" y2="62" stroke="#e11d48" stroke-width="2.2"/>
+  <line x1="188" y1="122" x2="214" y2="122" stroke="#e11d48" stroke-width="2.2"/>
+  <text x="217" y="96" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#e11d48">V<tspan font-size="7.5" dy="2">s</tspan></text>
+  <text x="169" y="138" font-family="sans-serif" font-size="9" font-weight="700" fill="#e11d48" text-anchor="middle">N<tspan font-size="7" dy="2">s</tspan></text>
+  <!-- Core label -->
+  <text x="120" y="97" font-family="sans-serif" font-size="9" font-weight="700" fill="#1e293b" text-anchor="middle">Soft Iron</text>
+  <text x="120" y="108" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#1e293b" text-anchor="middle">Core</text>
+  <!-- Turns ratio formula -->
+  <text x="120" y="166" font-family="sans-serif" font-size="10" font-weight="700" fill="#059669" text-anchor="middle">V<tspan font-size="7.5" dy="2">s</tspan><tspan font-size="10" dy="-2">/V</tspan><tspan font-size="7.5" dy="2">p</tspan><tspan font-size="10" dy="-2"> = N</tspan><tspan font-size="7.5" dy="2">s</tspan><tspan font-size="10" dy="-2">/N</tspan><tspan font-size="7.5" dy="2">p</tspan><tspan font-size="10" dy="-2"> = I</tspan><tspan font-size="7.5" dy="2">p</tspan><tspan font-size="10" dy="-2">/I</tspan><tspan font-size="7.5" dy="2">s</tspan></text>
+  <text x="120" y="181" font-family="sans-serif" font-size="9" font-weight="700" fill="#1e293b" text-anchor="middle">Works on AC only (Mutual Induction)</text>
+</svg>

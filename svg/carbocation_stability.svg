@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">Carbocation Stability Order</text>
+  <!-- 4 vertical bars showing increasing stability from left (CH3+) to right (3°) -->
+  <!-- Baseline y=132 -->
+  <line x1="20" y1="132" x2="220" y2="132" stroke="#1e293b" stroke-width="2"/>
+  <!-- CH3+ (lowest) -->
+  <rect x="28" y="106" width="38" height="26" rx="4" fill="#fef2f2" stroke="#e11d48" stroke-width="1.8"/>
+  <text x="47" y="100" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#e11d48" text-anchor="middle">CH3⁺</text>
+  <text x="47" y="123" font-family="sans-serif" font-size="8" font-weight="700" fill="#e11d48" text-anchor="middle">0 α-H</text>
+  <text x="47" y="146" font-family="sans-serif" font-size="9" font-weight="700" fill="#1e293b" text-anchor="middle">Methyl</text>
+  <!-- 1° -->
+  <rect x="78" y="86" width="38" height="46" rx="4" fill="#fefce8" stroke="#d97706" stroke-width="1.8"/>
+  <text x="97" y="80" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#d97706" text-anchor="middle">RCH2⁺</text>
+  <text x="97" y="113" font-family="sans-serif" font-size="8" font-weight="700" fill="#d97706" text-anchor="middle">3 α-H</text>
+  <text x="97" y="146" font-family="sans-serif" font-size="9" font-weight="700" fill="#1e293b" text-anchor="middle">1°</text>
+  <!-- 2° -->
+  <rect x="128" y="64" width="38" height="68" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+  <text x="147" y="58" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#2563eb" text-anchor="middle">R2CH⁺</text>
+  <text x="147" y="102" font-family="sans-serif" font-size="8" font-weight="700" fill="#2563eb" text-anchor="middle">6 α-H</text>
+  <text x="147" y="146" font-family="sans-serif" font-size="9" font-weight="700" fill="#1e293b" text-anchor="middle">2°</text>
+  <!-- 3° (highest) -->
+  <rect x="178" y="40" width="38" height="92" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="197" y="34" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#059669" text-anchor="middle">R3C⁺</text>
+  <text x="197" y="90" font-family="sans-serif" font-size="8" font-weight="700" fill="#059669" text-anchor="middle">9 α-H</text>
+  <text x="197" y="146" font-family="sans-serif" font-size="9" font-weight="700" fill="#1e293b" text-anchor="middle">3°</text>
+  <!-- Upward trend arrow -->
+  <line x1="36" y1="74" x2="164" y2="34" stroke="#7c3aed" stroke-width="2"/>
+  <polygon points="170,32 161,31 163,38" fill="#7c3aed"/>
+  <text x="90" y="49" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#7c3aed" text-anchor="middle" transform="rotate(-17,90,49)">+I &amp; Hyperconj.</text>
+  <!-- Footer -->
+  <text x="120" y="166" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#059669" text-anchor="middle">3° &gt; 2° &gt; 1° &gt; CH3⁺   (sp² Planar, 6e⁻)</text>
+  <text x="120" y="181" font-family="sans-serif" font-size="9" font-weight="700" fill="#0d9488" text-anchor="middle">Benzyl / Allyl stabilized by Resonance!</text>
+</svg>

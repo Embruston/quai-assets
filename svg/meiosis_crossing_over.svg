@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">Meiosis I: Crossing Over</text>
+  <!-- Step 1: Homologous pair (left, blue + red) -->
+  <g transform="translate(46,90)">
+    <path d="M-12,-42 Q-4,0 -12,42" fill="none" stroke="#2563eb" stroke-width="6" stroke-linecap="round"/>
+    <path d="M12,-42 Q4,0 12,42" fill="none" stroke="#e11d48" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="-8" cy="0" r="3" fill="#1e293b"/><circle cx="8" cy="0" r="3" fill="#1e293b"/>
+    <text x="0" y="57" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#1e293b" text-anchor="middle">Synapsis</text>
+  </g>
+  <polygon points="81,90 73,86 73,94" fill="#1e293b"/>
+  <!-- Step 2: Chiasma crossing over (center) -->
+  <g transform="translate(120,90)">
+    <path d="M-16,-42 C-16,-14 14,10 14,42" fill="none" stroke="#2563eb" stroke-width="6" stroke-linecap="round"/>
+    <path d="M16,-42 C16,-14 -14,10 -14,42" fill="none" stroke="#e11d48" stroke-width="6" stroke-linecap="round"/>
+    <!-- Chiasma ring highlight -->
+    <circle cx="0" cy="4" r="9" fill="none" stroke="#d97706" stroke-width="2" stroke-dasharray="3,2"/>
+    <text x="0" y="-49" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#d97706" text-anchor="middle">Chiasma</text>
+    <text x="0" y="57" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#d97706" text-anchor="middle">Pachytene</text>
+  </g>
+  <polygon points="159,90 151,86 151,94" fill="#1e293b"/>
+  <!-- Step 3: Recombinant chromatids (right, swapped bottom tips!) -->
+  <g transform="translate(194,90)">
+    <path d="M-12,-42 L-12,10" fill="none" stroke="#2563eb" stroke-width="6" stroke-linecap="round"/>
+    <path d="M-12,16 L-12,42" fill="none" stroke="#e11d48" stroke-width="6" stroke-linecap="round"/>
+    <path d="M12,-42 L12,10" fill="none" stroke="#e11d48" stroke-width="6" stroke-linecap="round"/>
+    <path d="M12,16 L12,42" fill="none" stroke="#2563eb" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="-12" cy="-12" r="3" fill="#1e293b"/><circle cx="12" cy="-12" r="3" fill="#1e293b"/>
+    <text x="0" y="57" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#059669" text-anchor="middle">Recombinants</text>
+  </g>
+  <!-- Footer -->
+  <text x="120" y="168" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#7c3aed" text-anchor="middle">Enzyme: Recombinase (Prophase I → Pachytene)</text>
+  <text x="120" y="182" font-family="sans-serif" font-size="9" font-weight="700" fill="#059669" text-anchor="middle">Creates Genetic Variation in Gametes (n)</text>
+</svg>

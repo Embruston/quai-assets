@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">Antibody Structure (IgG — H2L2)</text>
+  <!-- Two Heavy Chains (Y-shape core, blue) -->
+  <g stroke="#2563eb" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M111,148 L111,96 L78,50"/>
+    <path d="M129,148 L129,96 L162,50"/>
+  </g>
+  <!-- Two Light Chains (outer arms, teal) -->
+  <g stroke="#0d9488" stroke-width="9" stroke-linecap="round" fill="none">
+    <line x1="88" y1="90" x2="62" y2="54"/>
+    <line x1="152" y1="90" x2="178" y2="54"/>
+  </g>
+  <!-- Antigen-binding variable tips (red notch) -->
+  <circle cx="70" cy="48" r="10" fill="#fef2f2" stroke="#e11d48" stroke-width="1.8" stroke-dasharray="3,2"/>
+  <circle cx="170" cy="48" r="10" fill="#fef2f2" stroke="#e11d48" stroke-width="1.8" stroke-dasharray="3,2"/>
+  <!-- Disulfide bonds (–S–S–) amber bars -->
+  <g stroke="#d97706" stroke-width="2.4">
+    <line x1="115" y1="106" x2="125" y2="106"/>
+    <line x1="115" y1="114" x2="125" y2="114"/>
+    <line x1="82" y1="78" x2="90" y2="73"/>
+    <line x1="158" y1="78" x2="150" y2="73"/>
+  </g>
+  <!-- Labels -->
+  <text x="64" y="34" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#e11d48" text-anchor="middle">Antigen Site</text>
+  <text x="176" y="34" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#e11d48" text-anchor="middle">(Fab Variable)</text>
+  <text x="48" y="88" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#0d9488" text-anchor="end">Light (L)</text>
+  <text x="192" y="88" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#0d9488">Light (L)</text>
+  <text x="160" y="132" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#2563eb">Heavy (H)</text>
+  <line x1="135" y1="129" x2="156" y2="129" stroke="#1e293b" stroke-width="1"/>
+  <text x="86" y="114" font-family="sans-serif" font-size="8" font-weight="700" fill="#d97706" text-anchor="end">–S–S–</text>
+  <line x1="90" y1="111" x2="112" y2="111" stroke="#d97706" stroke-width="1"/>
+  <!-- Footer -->
+  <text x="120" y="170" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#7c3aed" text-anchor="middle">2 Heavy + 2 Light Chains (Disulfide Linked)</text>
+  <text x="120" y="183" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#1e293b" text-anchor="middle">IgG crosses placenta  |  IgA in colostrum</text>
+</svg>

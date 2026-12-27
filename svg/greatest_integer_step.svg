@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">Greatest Integer Function ⌊x⌋</text>
+  <!-- Faint guide grid (step = 26px) centered at origin (120, 108) -->
+  <g stroke="#1e293b" stroke-width="0.7" stroke-dasharray="2,3" stroke-opacity="0.22">
+    <line x1="42" y1="82" x2="198" y2="82"/><line x1="42" y1="56" x2="198" y2="56"/>
+    <line x1="42" y1="134" x2="198" y2="134"/>
+    <line x1="68" y1="36" x2="68" y2="156"/><line x1="94" y1="36" x2="94" y2="156"/>
+    <line x1="146" y1="36" x2="146" y2="156"/><line x1="172" y1="36" x2="172" y2="156"/>
+  </g>
+  <!-- Reference y = x diagonal dashed -->
+  <line x1="56" y1="158" x2="184" y2="44" stroke="#d97706" stroke-width="1.2" stroke-dasharray="4,3" stroke-opacity="0.65"/>
+  <!-- Axes -->
+  <line x1="36" y1="108" x2="206" y2="108" stroke="#1e293b" stroke-width="1.9"/>
+  <polygon points="212,108 203,104.5 203,111.5" fill="#1e293b"/>
+  <line x1="120" y1="158" x2="120" y2="34" stroke="#1e293b" stroke-width="1.9"/>
+  <polygon points="120,28 116.5,36 123.5,36" fill="#1e293b"/>
+  <!-- Step segments: closed dot left, open hollow circle right -->
+  <g stroke="#7c3aed" stroke-width="2.8" stroke-linecap="round">
+    <line x1="68" y1="158" x2="91" y2="158"/>
+    <line x1="94" y1="134" x2="117" y2="134"/>
+    <line x1="120" y1="108" x2="143" y2="108"/>
+    <line x1="146" y1="82" x2="169" y2="82"/>
+    <line x1="172" y1="56" x2="195" y2="56"/>
+  </g>
+  <!-- Solid left dots -->
+  <g fill="#7c3aed">
+    <circle cx="68" cy="158" r="3.4"/><circle cx="94" cy="134" r="3.4"/>
+    <circle cx="120" cy="108" r="3.4"/><circle cx="146" cy="82" r="3.4"/><circle cx="172" cy="56" r="3.4"/>
+  </g>
+  <!-- Hollow right dots -->
+  <g fill="#fefce8" stroke="#7c3aed" stroke-width="2">
+    <circle cx="94" cy="158" r="3.2"/><circle cx="120" cy="134" r="3.2"/>
+    <circle cx="146" cy="108" r="3.2"/><circle cx="172" cy="82" r="3.2"/><circle cx="198" cy="56" r="3.2"/>
+  </g>
+  <!-- Axis tick labels -->
+  <g font-family="sans-serif" font-size="8.5" font-weight="700" fill="#1e293b">
+    <text x="94" y="120" text-anchor="middle">−1</text>
+    <text x="146" y="120" text-anchor="middle">1</text>
+    <text x="172" y="120" text-anchor="middle">2</text>
+    <text x="114" y="85" text-anchor="end">1</text>
+    <text x="114" y="59" text-anchor="end">2</text>
+  </g>
+  <text x="190" y="45" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#d97706">y = x</text>
+  <!-- Footer -->
+  <text x="120" y="172" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#e11d48" text-anchor="middle">Discontinuous at every integer x ∈ ℤ</text>
+  <text x="120" y="185" font-family="sans-serif" font-size="9" font-weight="700" fill="#1e293b" text-anchor="middle">● Included (left)   ○ Excluded (right)</text>
+</svg>

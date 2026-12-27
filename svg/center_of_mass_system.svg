@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">Center of Mass (2-Body System)</text>
+  <!-- Axes origin (28,132) -->
+  <line x1="28" y1="132" x2="216" y2="132" stroke="#1e293b" stroke-width="1.8"/>
+  <polygon points="222,132 213,128 213,136" fill="#1e293b"/>
+  <text x="224" y="136" font-family="sans-serif" font-size="10" font-weight="700" fill="#1e293b">x</text>
+  <!-- Rod connecting m1(64,84) and m2(184,84); m1=3m, m2=m -> COM at (94,84) -->
+  <line x1="64" y1="84" x2="184" y2="84" stroke="#1e293b" stroke-width="3"/>
+  <!-- Fulcrum triangle under COM -->
+  <polygon points="94,90 83,110 105,110" fill="#fef2f2" stroke="#e11d48" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="94" cy="84" r="5" fill="#e11d48" stroke="#1e293b" stroke-width="1.4"/>
+  <text x="94" y="64" font-family="sans-serif" font-size="10" font-weight="700" fill="#e11d48" text-anchor="middle">COM</text>
+  <line x1="94" y1="68" x2="94" y2="79" stroke="#e11d48" stroke-width="1.5"/>
+  <!-- Mass m1 (heavier, larger) -->
+  <circle cx="64" cy="84" r="17" fill="#eff6ff" stroke="#2563eb" stroke-width="2.4"/>
+  <text x="64" y="88" font-family="sans-serif" font-size="11" font-weight="700" fill="#2563eb" text-anchor="middle">m1</text>
+  <text x="64" y="59" font-family="sans-serif" font-size="9" font-weight="700" fill="#2563eb" text-anchor="middle">3 kg</text>
+  <!-- Mass m2 (lighter, smaller) -->
+  <circle cx="184" cy="84" r="11.5" fill="#ecfdf5" stroke="#059669" stroke-width="2.4"/>
+  <text x="184" y="88" font-family="sans-serif" font-size="10" font-weight="700" fill="#059669" text-anchor="middle">m2</text>
+  <text x="184" y="66" font-family="sans-serif" font-size="9" font-weight="700" fill="#059669" text-anchor="middle">1 kg</text>
+  <!-- Distance brackets r1 and r2 -->
+  <line x1="64" y1="118" x2="94" y2="118" stroke="#2563eb" stroke-width="1.8"/>
+  <text x="79" y="128" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#2563eb" text-anchor="middle">r1</text>
+  <line x1="94" y1="118" x2="184" y2="118" stroke="#059669" stroke-width="1.8"/>
+  <text x="139" y="128" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#059669" text-anchor="middle">r2</text>
+  <!-- Vertical dashed drops to x-axis -->
+  <line x1="64" y1="101" x2="64" y2="132" stroke="#2563eb" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <line x1="94" y1="110" x2="94" y2="132" stroke="#e11d48" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <line x1="184" y1="96" x2="184" y2="132" stroke="#059669" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <text x="64" y="145" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#2563eb" text-anchor="middle">x1</text>
+  <text x="94" y="145" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#e11d48" text-anchor="middle">xcm</text>
+  <text x="184" y="145" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#059669" text-anchor="middle">x2</text>
+  <!-- Footer -->
+  <text x="120" y="166" font-family="sans-serif" font-size="10" font-weight="700" fill="#7c3aed" text-anchor="middle">x<tspan font-size="7.5" dy="2">cm</tspan><tspan font-size="10" dy="-2"> = (m1x1 + m2x2) / (m1 + m2)</tspan></text>
+  <text x="120" y="181" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#1e293b" text-anchor="middle">m1 r1 = m2 r2   (closer to heavier mass)</text>
+</svg>

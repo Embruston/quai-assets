@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">Calvin Cycle (C3 Dark Reaction)</text>
+  <!-- CO2 entry at top -->
+  <rect x="86" y="26" width="68" height="20" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+  <text x="120" y="40" font-family="sans-serif" font-size="9" font-weight="700" fill="#2563eb" text-anchor="middle">CO2 (RuBisCO)</text>
+  <line x1="120" y1="46" x2="120" y2="57" stroke="#2563eb" stroke-width="2"/>
+  <polygon points="120,62 116.5,56 123.5,56" fill="#2563eb"/>
+  <!-- Main cycle ring centered (120,104), r=39 -->
+  <circle cx="120" cy="104" r="39" fill="#f0fdfa" fill-opacity="0.55" stroke="#0d9488" stroke-width="2.8"/>
+  <polygon points="159,106 155,98 163,98" fill="#0d9488"/>
+  <polygon points="81,102 77,110 85,110" fill="#0d9488"/>
+  <text x="120" y="99" font-family="sans-serif" font-size="9" font-weight="700" fill="#0d9488" text-anchor="middle">Stroma</text>
+  <text x="120" y="111" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#0d9488" text-anchor="middle">(C3)</text>
+  <!-- 3 Phase pills -->
+  <rect x="80" y="58" width="80" height="18" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="1.4"/>
+  <text x="120" y="70" font-family="sans-serif" font-size="8" font-weight="700" fill="#059669" text-anchor="middle">1. Carboxylation</text>
+  <rect x="148" y="96" width="66" height="18" rx="4" fill="#fefce8" stroke="#d97706" stroke-width="1.4"/>
+  <text x="181" y="108" font-family="sans-serif" font-size="8" font-weight="700" fill="#d97706" text-anchor="middle">2. Reduction</text>
+  <rect x="22" y="96" width="70" height="18" rx="4" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.4"/>
+  <text x="57" y="108" font-family="sans-serif" font-size="8" font-weight="700" fill="#7c3aed" text-anchor="middle">3. Regen. RuBP</text>
+  <!-- Glucose output at bottom -->
+  <rect x="72" y="135" width="96" height="18" rx="4" fill="#fef2f2" stroke="#e11d48" stroke-width="1.4"/>
+  <text x="120" y="147" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#e11d48" text-anchor="middle">Glucose (C6H12O6)</text>
+  <!-- ATP/NADPH cost notes -->
+  <text x="192" y="76" font-family="sans-serif" font-size="8" font-weight="700" fill="#d97706" text-anchor="middle">ATP + NADPH</text>
+  <text x="48" y="76" font-family="sans-serif" font-size="8" font-weight="700" fill="#7c3aed" text-anchor="middle">RuBP (5C)</text>
+  <text x="192" y="136" font-family="sans-serif" font-size="8" font-weight="700" fill="#059669" text-anchor="middle">3-PGA (3C)</text>
+  <!-- Footer -->
+  <text x="120" y="169" font-family="sans-serif" font-size="9" font-weight="700" fill="#1e293b" text-anchor="middle">Per 1 Glucose:  6 CO2 + 18 ATP + 12 NADPH</text>
+  <text x="120" y="183" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#059669" text-anchor="middle">First stable product: 3-PGA (3-carbon)</text>
+</svg>

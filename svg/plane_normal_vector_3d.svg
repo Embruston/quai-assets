@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">3D Plane &amp; Normal Vector</text>
+  <!-- Tilted perspective plane parallelogram -->
+  <polygon points="34,132 162,132 206,86 78,86" fill="#f5f3ff" fill-opacity="0.7" stroke="#7c3aed" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Points P0(a) and P(r) on the plane -->
+  <circle cx="88" cy="112" r="3.4" fill="#059669"/>
+  <text x="80" y="125" font-family="sans-serif" font-size="9" font-weight="700" fill="#059669" text-anchor="end">P<tspan font-size="6.5" dy="2">0</tspan><tspan font-size="9" dy="-2">(a)</tspan></text>
+  <circle cx="152" cy="112" r="3.4" fill="#2563eb"/>
+  <text x="160" y="124" font-family="sans-serif" font-size="9" font-weight="700" fill="#2563eb">P(r)</text>
+  <!-- In-plane vector (r - a) -->
+  <line x1="88" y1="112" x2="144" y2="112" stroke="#2563eb" stroke-width="2.4"/>
+  <polygon points="150,112 142,108 142,116" fill="#2563eb"/>
+  <text x="120" y="125" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#2563eb" text-anchor="middle">r − a</text>
+  <!-- Normal vector n perpendicular straight UP from P0(88,112) -->
+  <line x1="88" y1="112" x2="88" y2="42" stroke="#e11d48" stroke-width="2.8"/>
+  <polygon points="88,34 83,44 93,44" fill="#e11d48"/>
+  <text x="98" y="47" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#e11d48">n = (A, B, C)</text>
+  <!-- Right angle symbol between n and (r-a) -->
+  <polyline points="88,101 99,101 99,112" fill="none" stroke="#e11d48" stroke-width="1.5"/>
+  <!-- Second small right angle hint to depth direction -->
+  <polyline points="88,104 95,97 95,105" fill="none" stroke="#e11d48" stroke-width="1.1" stroke-opacity="0.55"/>
+  <!-- Plane equation footer -->
+  <text x="120" y="156" font-family="sans-serif" font-size="10" font-weight="700" fill="#7c3aed" text-anchor="middle">Vector:  (r − a) · n = 0   (r · n = d)</text>
+  <text x="120" y="172" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#1e293b" text-anchor="middle">Cartesian:  Ax + By + Cz + D = 0</text>
+  <text x="120" y="185" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#059669" text-anchor="middle">Normal is ⊥ to every line lying in the plane</text>
+</svg>

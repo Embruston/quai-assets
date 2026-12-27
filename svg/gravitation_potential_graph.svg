@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190">
+  <text x="120" y="16" font-family="sans-serif" font-size="12" font-weight="700" fill="#1e293b" text-anchor="middle">Gravitational Potential V(r)</text>
+  <!-- Axes: r along top (y=46) because V(r) is always NEGATIVE! -->
+  <line x1="36" y1="46" x2="216" y2="46" stroke="#1e293b" stroke-width="2"/>
+  <polygon points="222,46 213,42 213,50" fill="#1e293b"/>
+  <text x="224" y="50" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#1e293b">r</text>
+  <line x1="36" y1="30" x2="36" y2="156" stroke="#1e293b" stroke-width="2"/>
+  <polygon points="36,162 32,153 40,153" fill="#1e293b"/>
+  <text x="27" y="49" font-family="sans-serif" font-size="10" font-weight="700" fill="#1e293b" text-anchor="end">0</text>
+  <text x="27" y="156" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#e11d48" text-anchor="end">−V</text>
+  <!-- Radius R vertical dashed line at x=98 -->
+  <line x1="98" y1="46" x2="98" y2="148" stroke="#059669" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="98" y="39" font-family="sans-serif" font-size="10" font-weight="700" fill="#059669" text-anchor="middle">R</text>
+  <!-- Surface potential V_s = -GM/R (y=114) and center V_c = -1.5 GM/R (y=148) -->
+  <line x1="36" y1="114" x2="98" y2="114" stroke="#2563eb" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <text x="32" y="117" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#2563eb" text-anchor="end">−GM/R</text>
+  <text x="32" y="144" font-family="sans-serif" font-size="8" font-weight="700" fill="#7c3aed" text-anchor="end">−1.5</text>
+  <!-- Curve inside solid sphere (r<R): parabola from (36,148) to (98,114) -->
+  <path d="M36,148 Q68,148 98,114" fill="none" stroke="#7c3aed" stroke-width="2.6"/>
+  <!-- Curve outside sphere (r>=R): -GM/r approaching 0 -->
+  <path d="M98,114 C122,82 152,60 212,52" fill="none" stroke="#2563eb" stroke-width="2.6"/>
+  <!-- Hollow shell flat interior (dashed teal) -->
+  <line x1="36" y1="114" x2="98" y2="114" stroke="#0d9488" stroke-width="2" stroke-dasharray="5,3"/>
+  <circle cx="98" cy="114" r="3.4" fill="#e11d48"/>
+  <!-- Labels -->
+  <text x="72" y="106" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#0d9488" text-anchor="middle">Shell (const)</text>
+  <text x="74" y="142" font-family="sans-serif" font-size="8.5" font-weight="700" fill="#7c3aed" text-anchor="middle">Solid</text>
+  <text x="162" y="84" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#2563eb">V = −GM / r</text>
+  <!-- Footer -->
+  <text x="120" y="179" font-family="sans-serif" font-size="9.5" font-weight="700" fill="#1e293b" text-anchor="middle">Solid sphere: V<tspan font-size="7" dy="2">center</tspan><tspan font-size="9.5" dy="-2"> = (3/2) V</tspan><tspan font-size="7" dy="2">surface</tspan><tspan font-size="9.5" dy="-2">  (&lt; 0)</tspan></text>
+</svg>
