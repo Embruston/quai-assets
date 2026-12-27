@@ -134,5 +134,258 @@
     "antibody_igg_shape",
     "pcr_thermal_cycle",
     "ecological_pyramid"
-  ]
+  ],
+  "catalog": {
+    "physics": {
+      "11": {
+        "kinematics": [
+          "vt_graph_motion",
+          "st_graph_motion",
+          "relative_velocity_rain",
+          "projectile_motion"
+        ],
+        "laws_of_motion": [
+          "fbd_block",
+          "pulley_2t",
+          "incline_friction",
+          "banked_road_fbd",
+          "conical_pendulum",
+          "circular_motion"
+        ],
+        "work_energy_power": [
+          "vertical_circle_tension",
+          "elastic_collision_1d"
+        ],
+        "rotational_motion": [
+          "center_of_mass_system",
+          "rolling_motion_incline",
+          "moment_of_inertia_shapes"
+        ],
+        "gravitation": [
+          "kepler_elliptical_orbit",
+          "gravitation_potential_graph"
+        ],
+        "properties_of_matter": [
+          "bernoulli_pipe_flow",
+          "stress_strain_curve"
+        ],
+        "thermodynamics": [
+          "carnot_pv_diagram"
+        ],
+        "oscillations_waves": [
+          "spring_block",
+          "shm_pendulum",
+          "wave_transverse",
+          "standing_wave_harmonics",
+          "organ_pipe_open_closed",
+          "doppler_effect"
+        ]
+      },
+      "12": {
+        "electrostatics": [
+          "electric_dipole_field",
+          "gauss_law_sphere",
+          "capacitor_series_parallel"
+        ],
+        "current_electricity": [
+          "circuit_rc",
+          "wheatstone_bridge",
+          "kirchhoff_loop_circuit"
+        ],
+        "magnetism_emi_ac": [
+          "magnetic_field_wire",
+          "solenoid_field",
+          "faraday_emi_coil",
+          "ac_lcr_phasor",
+          "transformer_diagram"
+        ],
+        "ray_wave_optics": [
+          "lens_convex",
+          "lens_concave",
+          "mirror_concave",
+          "prism_refraction",
+          "young_double_slit"
+        ],
+        "modern_physics": [
+          "bohr_atom",
+          "photoelectric_graph"
+        ]
+      }
+    },
+    "chemistry": {
+      "11": {
+        "atomic_structure": [
+          "atomic_orbitals_sp"
+        ],
+        "periodicity": [
+          "periodic_trends_arrows"
+        ],
+        "chemical_bonding": [
+          "vsepr_tetrahedral",
+          "vsepr_trigonal_planar",
+          "vsepr_octahedral",
+          "vsepr_trigonal_bipyramidal",
+          "hybridization_sp2_sp3",
+          "molecular_orbital_o2",
+          "hydrogen_bonding"
+        ],
+        "states_of_matter": [
+          "boyle_charles_graphs",
+          "maxwell_boltzmann_curve",
+          "phase_diagram_water"
+        ],
+        "equilibrium": [
+          "le_chatelier_shift",
+          "buffer_ph_scale",
+          "titration_curve"
+        ],
+        "goc_hydrocarbons": [
+          "carbocation_stability",
+          "benzene_ring",
+          "markovnikov_addition"
+        ]
+      },
+      "12": {
+        "solid_state": [
+          "crystal_fcc_bcc"
+        ],
+        "solutions": [
+          "raoult_law_deviation"
+        ],
+        "electrochemistry": [
+          "galvanic_cell",
+          "electrochemical_series_bar"
+        ],
+        "chemical_kinetics": [
+          "energy_profile_exo",
+          "first_order_kinetics_graph",
+          "arrhenius_activation_plot"
+        ],
+        "metallurgy": [
+          "elligham_diagram_metal"
+        ],
+        "coordination_compounds": [
+          "crystal_field_splitting"
+        ],
+        "organic_haloalkanes_carbonyls": [
+          "optical_isomerism_mirror",
+          "sn2_mechanism",
+          "sn1_vs_sn2_compare",
+          "aldol_condensation_flow"
+        ]
+      }
+    },
+    "maths": {
+      "11": {
+        "sets_relations_functions": [
+          "venn_diagram_2set",
+          "venn_diagram_3set",
+          "modulus_function_graph",
+          "greatest_integer_step"
+        ],
+        "trigonometry": [
+          "unit_circle_trig"
+        ],
+        "complex_numbers": [
+          "argand_plane",
+          "complex_roots_unity"
+        ],
+        "quadratic_equations": [
+          "quadratic_roots_graph"
+        ],
+        "straight_lines_conics": [
+          "straight_line_intercepts",
+          "circle_tangent_chord",
+          "conic_parabola",
+          "conic_ellipse",
+          "conic_hyperbola"
+        ],
+        "limits_derivatives": [
+          "limits_continuity_graph",
+          "derivative_tangent"
+        ]
+      },
+      "12": {
+        "inverse_trigonometry": [
+          "inverse_trig_graphs"
+        ],
+        "matrices_determinants": [
+          "matrix_2x2_determinant"
+        ],
+        "applications_of_derivatives": [
+          "maxima_minima_curve",
+          "rolle_mean_value_theorem"
+        ],
+        "integrals_differential_eq": [
+          "integral_area_curve",
+          "definite_integral_properties",
+          "differential_slope_field"
+        ],
+        "vectors_3d_geometry": [
+          "vector_addition_triangle",
+          "vector_cross_product",
+          "plane_normal_vector_3d"
+        ],
+        "probability_statistics": [
+          "probability_tree_diagram",
+          "binomial_distribution_bars",
+          "normal_distribution"
+        ]
+      }
+    },
+    "biology": {
+      "11": {
+        "cell_biology": [
+          "prokaryotic_bacteria_cell",
+          "animal_cell",
+          "plant_cell",
+          "fluid_mosaic_membrane",
+          "mitochondria",
+          "chloroplast"
+        ],
+        "biomolecules": [
+          "enzyme_lock_key"
+        ],
+        "cell_cycle_division": [
+          "mitosis_stages",
+          "meiosis_crossing_over"
+        ],
+        "plant_physiology": [
+          "light_reaction_thylakoid",
+          "calvin_cycle_loop",
+          "glycolysis_atp_flow",
+          "krebs_cycle_ring"
+        ],
+        "human_physiology": [
+          "alveoli_gas_exchange",
+          "human_heart",
+          "nephron_diagram",
+          "sarcomere_muscle_unit",
+          "neuron_structure",
+          "human_brain_lobes",
+          "human_eye_anatomy",
+          "human_ear_anatomy"
+        ]
+      },
+      "12": {
+        "reproduction": [
+          "flower_parts"
+        ],
+        "molecular_inheritance": [
+          "dna_double_helix",
+          "transcription_translation",
+          "lac_operon_model"
+        ],
+        "human_health_immunity": [
+          "antibody_igg_shape"
+        ],
+        "biotechnology": [
+          "pcr_thermal_cycle"
+        ],
+        "ecology": [
+          "ecological_pyramid"
+        ]
+      }
+    }
+  }
 }
